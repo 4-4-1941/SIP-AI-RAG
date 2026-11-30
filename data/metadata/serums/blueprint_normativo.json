@@ -1,19 +1,19 @@
 {
  "version": "2026-11-11",
  "criterio": "Preguntas RESPALDADAS con la norma como fuente principal; un examen se cuenta si la pregunta apareció en él. Es orientativo.",
- "total_preguntas": 1398,
+ "total_preguntas": 1411,
  "peso_por_eje": {
   "Salud pública": 44.4,
-  "Cuidado integral de salud": 32.3,
+  "Cuidado integral de salud": 32.2,
   "Gestión de servicios de salud": 14.7,
   "Ética e interculturalidad": 6.2,
-  "Investigación": 2.4
+  "Investigación": 2.5
  },
  "preguntas_por_examen": {
-  "2025-I": 198,
-  "2025-II": 506,
-  "2026-I": 345,
-  "2026-II": 349
+  "2025-I": 201,
+  "2025-II": 510,
+  "2026-I": 346,
+  "2026-II": 354
  },
  "normas": [
   {
@@ -21,11 +21,11 @@
    "sumilla": "DECRETO SUPREMO QUE APRUEBA LA POLÍTICA NACIONAL MULTISECTORIAL DE SALUD AL",
    "sumilla_por_verificar": false,
    "eje": "Salud pública",
-   "preguntas": 340,
-   "porcentaje": 24.3,
+   "preguntas": 342,
+   "porcentaje": 24.2,
    "por_examen": {
-    "2025-I": 40,
-    "2025-II": 124,
+    "2025-I": 41,
+    "2025-II": 125,
     "2026-I": 84,
     "2026-II": 92
    },
@@ -44,7 +44,7 @@
    "sumilla_por_verificar": false,
    "eje": "Cuidado integral de salud",
    "preguntas": 89,
-   "porcentaje": 6.4,
+   "porcentaje": 6.3,
    "por_examen": {
     "2025-I": 8,
     "2025-II": 45,
@@ -154,7 +154,7 @@
    "sumilla_por_verificar": false,
    "eje": "Salud pública",
    "preguntas": 40,
-   "porcentaje": 2.9,
+   "porcentaje": 2.8,
    "por_examen": {
     "2025-I": 3,
     "2025-II": 13,
@@ -197,13 +197,13 @@
    "sumilla": "Aprobar la NTS W 021-MINSAlDGSPrV.03 Norma Técnica de Salud \"Categorías de Establecimientos del Sector Salud\" que en documento adjunto",
    "sumilla_por_verificar": false,
    "eje": "Gestión de servicios de salud",
-   "preguntas": 33,
+   "preguntas": 34,
    "porcentaje": 2.4,
    "por_examen": {
     "2025-I": 4,
     "2025-II": 11,
     "2026-I": 10,
-    "2026-II": 8
+    "2026-II": 9
    },
    "temas": [
     "Categorización de establecimientos de salud",
@@ -263,13 +263,13 @@
    "sumilla": "NTS N° 238 -MINSA/DGIESP-2025 NORMA TÉCNICA DE SALUD PARA EL CONTROL DE CRECIMIENTO Y DESARROLLO DEL NIÑO NO",
    "sumilla_por_verificar": false,
    "eje": "Cuidado integral de salud",
-   "preguntas": 26,
+   "preguntas": 27,
    "porcentaje": 1.9,
    "por_examen": {
     "2025-I": 1,
     "2025-II": 10,
     "2026-I": 7,
-    "2026-II": 8
+    "2026-II": 9
    },
    "temas": [
     "Higiene bucal",
@@ -285,10 +285,10 @@
    "sumilla": "Aprobar la \"Gula Técnica para la detección y corrección oportuna de problemas visuales en la niña y el niño menor de cinco años°, que en documento adjunto forma",
    "sumilla_por_verificar": false,
    "eje": "Cuidado integral de salud",
-   "preguntas": 25,
+   "preguntas": 26,
    "porcentaje": 1.8,
    "por_examen": {
-    "2025-I": 9,
+    "2025-I": 10,
     "2025-II": 9,
     "2026-I": 4,
     "2026-II": 3
@@ -296,8 +296,8 @@
    "temas": [
     "Tamizaje visual",
     "Evaluación del reflejo rojo luminoso corneal",
-    "Catarata congénita",
-    "Tamizaje visual infantil"
+    "Procedimientos de atención al usuario",
+    "Catarata congénita"
    ],
    "compendio": "Componente de Salud Ocular - DENOT",
    "url_oficial": "https://www.gob.pe/institucion/minsa/normas-legales/189882-228-2017-minsa"
@@ -307,13 +307,13 @@
    "sumilla": "Norma Técnica de Salud para la Prevención y Control de la Tuberculosis",
    "sumilla_por_verificar": false,
    "eje": "Salud pública",
-   "preguntas": 25,
+   "preguntas": 26,
    "porcentaje": 1.8,
    "por_examen": {
     "2025-I": 4,
     "2025-II": 12,
     "2026-I": 4,
-    "2026-II": 5
+    "2026-II": 6
    },
    "temas": [
     "Tuberculosis",
@@ -439,11 +439,11 @@
    "sumilla": "Aprobar la Directiva Administrativa N° 1-99 -MINSA/DGSP-V.01, \"Directiva Administrativa que establece la Cartera de Servicios de Salud\", la misma",
    "sumilla_por_verificar": false,
    "eje": "Cuidado integral de salud",
-   "preguntas": 14,
-   "porcentaje": 1.0,
+   "preguntas": 15,
+   "porcentaje": 1.1,
    "por_examen": {
     "2025-I": 2,
-    "2025-II": 6,
+    "2025-II": 7,
     "2026-I": 0,
     "2026-II": 6
    },
@@ -545,6 +545,28 @@
    "url_oficial": "https://www.gob.pe/institucion/minsa/normas-legales/192736-043-2016-minsa"
   },
   {
+   "norma": "Resolución Ministerial N.° 485-2015-MINSA",
+   "sumilla": "Aprobar el Documento Técnico: \"Orientaciones Técnicas para Promover Universidades Saludables\", que forma parte integrante de la presente Resolución Ministerial.",
+   "sumilla_por_verificar": false,
+   "eje": "Salud pública",
+   "preguntas": 12,
+   "porcentaje": 0.9,
+   "por_examen": {
+    "2025-I": 1,
+    "2025-II": 5,
+    "2026-I": 3,
+    "2026-II": 3
+   },
+   "temas": [
+    "Participación comunitaria",
+    "Promoción de la salud",
+    "Determinantes de la salud",
+    "Carta de compromiso en promoción de la salud"
+   ],
+   "compendio": "Dirección de Promoción de la Salud",
+   "url_oficial": "https://www.gob.pe/institucion/minsa/normas-legales/194123-485-2015-minsa"
+  },
+  {
    "norma": "Resolución Ministerial N.° 789-2023-MINSA",
    "sumilla": "Aprobar la NTS N° 203 -MINSA/DGIESP-2023, Norma Tecnica de Salud para el Cuidado Integral de Salud de las Personas Adultas Mayores, que como Anexo",
    "sumilla_por_verificar": false,
@@ -633,26 +655,26 @@
    "url_oficial": "https://www.gob.pe/institucion/minsa/normas-legales/192319-353-2016-minsa"
   },
   {
-   "norma": "Resolución Ministerial N.° 485-2015-MINSA",
-   "sumilla": "Aprobar el Documento Técnico: \"Orientaciones Técnicas para Promover Universidades Saludables\", que forma parte integrante de la presente Resolución Ministerial.",
+   "norma": "Resolución Ministerial N.° 981-2016-MINSA",
+   "sumilla": "Aprobar la .NTS 123 ' zMINSA/2016/DGIESP: Norma Técnica de Salud para la Evaluación, Calificación, y Certificación de la Persona con Discapacidad,",
    "sumilla_por_verificar": false,
-   "eje": "Salud pública",
-   "preguntas": 11,
-   "porcentaje": 0.8,
+   "eje": "Cuidado integral de salud",
+   "preguntas": 10,
+   "porcentaje": 0.7,
    "por_examen": {
-    "2025-I": 1,
-    "2025-II": 4,
+    "2025-I": 2,
+    "2025-II": 3,
     "2026-I": 3,
-    "2026-II": 3
+    "2026-II": 2
    },
    "temas": [
-    "Participación comunitaria",
-    "Determinantes de la salud",
-    "Carta de compromiso en promoción de la salud",
-    "Ejes temáticos de intervención"
+    "Enfoques de investigación",
+    "Trastornos del habla",
+    "Solicitud de expedientes clínicos",
+    "Comunicación en salud"
    ],
-   "compendio": "Dirección de Promoción de la Salud",
-   "url_oficial": "https://www.gob.pe/institucion/minsa/normas-legales/194123-485-2015-minsa"
+   "compendio": "Ver las 4 normas",
+   "url_oficial": "https://www.gob.pe/institucion/minsa/normas-legales/2806640-981-2016-minsa"
   },
   {
    "norma": "Resolución Ministerial N.° 545-2012-MINSA",
@@ -743,28 +765,6 @@
    "url_oficial": "https://www.gob.pe/institucion/minsa/normas-legales/240648-240-2013-minsa"
   },
   {
-   "norma": "Resolución Ministerial N.° 981-2016-MINSA",
-   "sumilla": "Aprobar la .NTS 123 ' zMINSA/2016/DGIESP: Norma Técnica de Salud para la Evaluación, Calificación, y Certificación de la Persona con Discapacidad,",
-   "sumilla_por_verificar": false,
-   "eje": "Cuidado integral de salud",
-   "preguntas": 9,
-   "porcentaje": 0.6,
-   "por_examen": {
-    "2025-I": 1,
-    "2025-II": 3,
-    "2026-I": 3,
-    "2026-II": 2
-   },
-   "temas": [
-    "Trastornos del habla",
-    "Solicitud de expedientes clínicos",
-    "Comunicación en salud",
-    "Trastornos del lenguaje"
-   ],
-   "compendio": "Dirección de Discapacidad",
-   "url_oficial": "https://www.gob.pe/institucion/minsa/normas-legales/2806640-981-2016-minsa"
-  },
-  {
    "norma": "Decreto Supremo N.° 012-2025-SA",
    "sumilla": "",
    "sumilla_por_verificar": true,
@@ -785,6 +785,28 @@
    ],
    "compendio": "Ver las 24 normas",
    "url_oficial": "https://www.gob.pe/institucion/minsa/normas-legales/6944165-012-2025-sa"
+  },
+  {
+   "norma": "Resolución Ministerial N.° 334-2023-MINSA",
+   "sumilla": "Aprobar la Directiva Sanitaria N° 150 -MINSA-DGIESP-2023 Directiva Sanitaria que establece disposiciones para el cuidado integral de la salud mental de niñas,",
+   "sumilla_por_verificar": false,
+   "eje": "Salud pública",
+   "preguntas": 8,
+   "porcentaje": 0.6,
+   "por_examen": {
+    "2025-I": 1,
+    "2025-II": 2,
+    "2026-I": 2,
+    "2026-II": 3
+   },
+   "temas": [
+    "Salud mental",
+    "Atención prenatal",
+    "Atención a personas con discapacidad",
+    "Tamizaje de TB"
+   ],
+   "compendio": "Dirección de Salud Mental",
+   "url_oficial": "https://www.gob.pe/institucion/minsa/normas-legales/4033079-334-2023-minsa"
   },
   {
    "norma": "Resolución Ministerial N.° 206-2017-MINSA",
@@ -851,28 +873,6 @@
    ],
    "compendio": "Centro Nacional de Epidemiología, Prevención y Control de Enfermedades",
    "url_oficial": "https://www.gob.pe/institucion/minsa/normas-legales/197404-063-2014-minsa"
-  },
-  {
-   "norma": "Resolución Ministerial N.° 334-2023-MINSA",
-   "sumilla": "Aprobar la Directiva Sanitaria N° 150 -MINSA-DGIESP-2023 Directiva Sanitaria que establece disposiciones para el cuidado integral de la salud mental de niñas,",
-   "sumilla_por_verificar": false,
-   "eje": "Salud pública",
-   "preguntas": 7,
-   "porcentaje": 0.5,
-   "por_examen": {
-    "2025-I": 1,
-    "2025-II": 2,
-    "2026-I": 2,
-    "2026-II": 2
-   },
-   "temas": [
-    "Salud mental",
-    "Atención prenatal",
-    "Atención a personas con discapacidad",
-    "Tamizaje de TB"
-   ],
-   "compendio": "Dirección de Salud Mental",
-   "url_oficial": "https://www.gob.pe/institucion/minsa/normas-legales/4033079-334-2023-minsa"
   },
   {
    "norma": "NTS N° 201 -MINSA DGIESP-2023",
@@ -1398,6 +1398,26 @@
    "url_oficial": "https://www.gob.pe/institucion/minsa/normas-legales/6595237-200-2025-minsa"
   },
   {
+   "norma": "Resolución Ministerial N.° 380-2025-MINSA",
+   "sumilla": "Aprobar el Documento Tecnico: Perfil de Competencias del Epidemiologo/a en Salud, que como Anexo forma parte integrante de la presents Resolucion",
+   "sumilla_por_verificar": false,
+   "eje": "Salud pública",
+   "preguntas": 4,
+   "porcentaje": 0.3,
+   "por_examen": {
+    "2025-I": 0,
+    "2025-II": 1,
+    "2026-I": 1,
+    "2026-II": 2
+   },
+   "temas": [
+    "Epidemiología",
+    "Análisis FODA"
+   ],
+   "compendio": "Centro Nacional de Epidemiología, Prevención y Control de Enfermedades",
+   "url_oficial": "https://www.gob.pe/institucion/minsa/normas-legales/6837807-380-2025-minsa"
+  },
+  {
    "norma": "Decreto Supremo N.° 013-2016-SA",
    "sumilla": "Aprueban Reglamento que regula la Presentación y Contenido de los",
    "sumilla_por_verificar": false,
@@ -1546,25 +1566,6 @@
    "url_oficial": ""
   },
   {
-   "norma": "Resolución Ministerial N.° 380-2025-MINSA",
-   "sumilla": "Aprobar el Documento Tecnico: Perfil de Competencias del Epidemiologo/a en Salud, que como Anexo forma parte integrante de la presents Resolucion",
-   "sumilla_por_verificar": false,
-   "eje": "Salud pública",
-   "preguntas": 3,
-   "porcentaje": 0.2,
-   "por_examen": {
-    "2025-I": 0,
-    "2025-II": 0,
-    "2026-I": 1,
-    "2026-II": 2
-   },
-   "temas": [
-    "Epidemiología"
-   ],
-   "compendio": "Centro Nacional de Epidemiología, Prevención y Control de Enfermedades",
-   "url_oficial": "https://www.gob.pe/institucion/minsa/normas-legales/6837807-380-2025-minsa"
-  },
-  {
    "norma": "nts-242-minsa-dgiesp-2026-cadena-frio",
    "sumilla": "nts-242-minsa-dgiesp-2026-cadena-frio",
    "sumilla_por_verificar": false,
@@ -1700,6 +1701,26 @@
    "temas": [
     "Prevención de riesgos metabólicos",
     "Salud de la mujer"
+   ],
+   "compendio": "",
+   "url_oficial": ""
+  },
+  {
+   "norma": "192109_RM_518.pdf20180904-20266-hrp7fe.pdf",
+   "sumilla": "192109_RM_518.pdf20180904-20266-hrp7fe.pdf",
+   "sumilla_por_verificar": false,
+   "eje": "Cuidado integral de salud",
+   "preguntas": 2,
+   "porcentaje": 0.1,
+   "por_examen": {
+    "2025-I": 0,
+    "2025-II": 1,
+    "2026-I": 0,
+    "2026-II": 1
+   },
+   "temas": [
+    "Parto humanizado y interculturalidad",
+    "Adecuación cultural"
    ],
    "compendio": "",
    "url_oficial": ""
@@ -2056,25 +2077,6 @@
    "url_oficial": "https://www.gob.pe/institucion/minsa/normas-legales/192109-518-2016-minsa"
   },
   {
-   "norma": "192109_RM_518.pdf20180904-20266-hrp7fe.pdf",
-   "sumilla": "192109_RM_518.pdf20180904-20266-hrp7fe.pdf",
-   "sumilla_por_verificar": false,
-   "eje": "Cuidado integral de salud",
-   "preguntas": 1,
-   "porcentaje": 0.1,
-   "por_examen": {
-    "2025-I": 0,
-    "2025-II": 1,
-    "2026-I": 0,
-    "2026-II": 0
-   },
-   "temas": [
-    "Parto humanizado y interculturalidad"
-   ],
-   "compendio": "",
-   "url_oficial": ""
-  },
-  {
    "norma": "SALUD_BUCAL_2025",
    "sumilla": "",
    "sumilla_por_verificar": true,
@@ -2317,6 +2319,25 @@
    },
    "temas": [
     "Infecciones asociadas a la atención en salud"
+   ],
+   "compendio": "",
+   "url_oficial": ""
+  },
+  {
+   "norma": "Resolución_Ministerial_N°1023-2020-MINSA",
+   "sumilla": "",
+   "sumilla_por_verificar": true,
+   "eje": "Cuidado integral de salud",
+   "preguntas": 1,
+   "porcentaje": 0.1,
+   "por_examen": {
+    "2025-I": 0,
+    "2025-II": 0,
+    "2026-I": 1,
+    "2026-II": 0
+   },
+   "temas": [
+    "Manejo de emergencias ambientales"
    ],
    "compendio": "",
    "url_oficial": ""
