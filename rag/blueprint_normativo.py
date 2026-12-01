@@ -88,4 +88,3 @@ json.dump({'version': '2026-11-11', 'criterio': 'Preguntas RESPALDADAS con la no
   'total_preguntas': tot, 'peso_por_eje': {e: round(100 * n / tot, 1) for e, n in ejes.most_common()},
   'preguntas_por_examen': {e: porex.get(e, 0) for e in EX}, 'normas': out}, open(SAL, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 print('normas', len(out), 'preguntas', tot, '->', SAL)
-    
