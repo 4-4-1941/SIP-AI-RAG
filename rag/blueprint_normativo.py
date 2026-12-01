@@ -1,8 +1,14 @@
 # Blueprint normativo SERUMS. Uso (desde la carpeta del repo): python rag/blueprint_normativo.py
-import json, glob, os, re, collections, subprocess
+import json, glob, os, re, collections, subprocess, argparse
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
 SAL = R + 'data/metadata/serums/blueprint_normativo.json'
 EX = ['2025-I', '2025-II', '2026-I', '2026-II']
+ap = argparse.ArgumentParser()
+ap.add_argument('--justificacion', default=R + 'data/preguntas/justificacion_normativa.json')
+ap.add_argument('--banco', default=R + 'data/preguntas/parafraseadas.json', help='banco con eje, tema y convocatorias_origen (opcionales)')
+ap.add_argument('--salida', default=R + 'data/metadata/serums/blueprint_normativo.json')
+A = ap.parse_args()
+SAL = A.salida
 
 def limpio(t):
     t = re.sub(r'\s*-\s*Normas y documentos legales.*$', '', t)
@@ -56,15 +62,16 @@ def sumilla(s):
 def dudoso(x):
     return (not x) or bool(re.search(r'\b\d \d \d\b|[|{}\\]|\w\s\.\s\w', x))
 
-j = json.load(open(R + 'data/preguntas/justificacion_normativa.json', encoding='utf8'))
-P = {x['id']: x for x in json.load(open(R + 'data/preguntas/parafraseadas.json', encoding='utf8'))['preguntas']}
+j = json.load(open(A.justificacion, encoding='utf8'))
+_B = json.load(open(A.banco, encoding='utf8'))
+P = {x['id']: x for x in (_B['preguntas'] if isinstance(_B, dict) else _B)}
 N = collections.defaultdict(lambda: {'t': 0, 'ex': collections.Counter(), 'eje': collections.Counter(), 'tema': collections.Counter(), 's': None})
 for k, x in j.items():
     if x.get('veredicto') != 'RESPALDADA' or not x.get('fuentes') or k not in P: continue
     s = x['fuentes'][0]; d = N[nombre(s)]
     d['s'] = d['s'] or s; d['t'] += 1
-    for c in P[k]['convocatorias_origen']: d['ex'][c] += 1
-    d['eje'][P[k]['eje']] += 1; d['tema'][P[k]['tema']] += 1
+    for c in P[k].get('convocatorias_origen', []): d['ex'][c] += 1
+    d['eje'][P[k].get('eje', '')] += 1; d['tema'][P[k].get('tema', '')] += 1
 tot = sum(d['t'] for d in N.values())
 ejes = collections.Counter(); porex = collections.Counter()
 for d in N.values():
@@ -81,3 +88,4 @@ json.dump({'version': '2026-11-11', 'criterio': 'Preguntas RESPALDADAS con la no
   'total_preguntas': tot, 'peso_por_eje': {e: round(100 * n / tot, 1) for e, n in ejes.most_common()},
   'preguntas_por_examen': {e: porex.get(e, 0) for e in EX}, 'normas': out}, open(SAL, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 print('normas', len(out), 'preguntas', tot, '->', SAL)
+    
