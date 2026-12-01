@@ -11,7 +11,7 @@ Uso (desde ~/SIP-AI-RAG):
   python3 rag/justificador_normativo.py --todo --reevaluar -> repite las SIN_RESPALDO con las guías y normas JSON
   python3 rag/justificador_normativo.py --todo --entrada data/preguntas/serum_app_bien_estructuradas.json --salida data/preguntas/justificacion_serum_app.json
 Opciones: --n 100  --rpm 30  --reintentar (repite las que fallaron)"""
-import argparse, json, math, os, random, re, sys, time, unicodedata, urllib.error, urllib.request
+import argparse, json, math, os, random, re, sys, time, unicodedata, urllib.error, urllib.request, hashlib
 from collections import Counter, defaultdict
 
 RAIZ = os.getcwd()
@@ -182,6 +182,20 @@ def auditar(clave, sistema, p, ix):
             "fuentes": sorted({o for o, _ in frags})}
 
 
+def huella(p):
+    base = json.dumps([norm(p["enunciado"]), p["opciones"], p["clave"], p.get("clave_texto", "")], ensure_ascii=False)
+    return hashlib.sha256(base.encode("utf-8")).hexdigest()
+
+
+def guardar(res):
+    """Escritura atómica: primero archivo temporal validado, luego reemplazo."""
+    tmp = SALIDA + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(res, f, ensure_ascii=False, indent=1)
+    json.load(open(tmp, encoding="utf-8"))
+    os.replace(tmp, SALIDA)
+
+
 def main():
     global PARAF, SALIDA
     ap = argparse.ArgumentParser()
@@ -194,23 +208,54 @@ def main():
     ap.add_argument("--guardar_cada", type=int, default=10, help="guardar y mostrar avance cada N preguntas (por defecto 10)")
     ap.add_argument("--reevaluar", action="store_true", help="repite las SIN_RESPALDO y con error usando el índice ampliado")
     a = ap.parse_args()
+    HISTORICO = os.path.join(RAIZ, "data", "preguntas", "justificacion_normativa.json")
+    PARAF_DEFECTO = os.path.join(RAIZ, "data", "preguntas", "parafraseadas.json")
     if a.entrada:
         PARAF = os.path.abspath(a.entrada)
+        if not a.salida:
+            sys.exit("Con --entrada debes indicar --salida explícito. No se escribe en el histórico por defecto.")
     if a.salida:
         SALIDA = os.path.abspath(a.salida)
+    if os.path.abspath(SALIDA) == os.path.abspath(HISTORICO) and os.path.abspath(PARAF) != os.path.abspath(PARAF_DEFECTO):
+        sys.exit("Negado: el histórico solo admite resultados de parafraseadas.json.")
     if not os.path.exists(PARAF):
         sys.exit("No existe el archivo de preguntas: " + PARAF + ". ¿Estás en ~/SIP-AI-RAG?")
     L = json.load(open(PARAF, encoding="utf-8"))
     L = L if isinstance(L, list) else next(v for v in L.values() if isinstance(v, list))
     if not a.todo:
         L = random.Random(7).sample(L, min(a.n, len(L)))
+    BANCO = os.path.basename(PARAF)
     res = json.load(open(SALIDA, encoding="utf-8")) if os.path.exists(SALIDA) else {}
+    ajenas = [k for k, v in res.items() if not isinstance(v, dict) or v.get("banco") != BANCO]
+    if ajenas:
+        sys.exit(f"Negado: {len(ajenas)} resultados de la salida no son de {BANCO}. Usa otro --salida.")
+    por_huella = {v["huella"]: (k, v) for k, v in res.items() if v.get("huella")}
+
     def repetir(r):
         return "error" in r or r.get("veredicto") == "SIN_RESPALDO"
-    pend = [p for p in L if p["id"] not in res or ((a.reintentar or a.reevaluar) and "error" in res[p["id"]])
-            or (a.reevaluar and repetir(res[p["id"]]))]
-    print(f"Preguntas: {len(L)} | pendientes: {len(pend)}")
-    if not pend:
+
+    cola, reusadas, cambiadas = [], 0, 0
+    for p in L:
+        h, pid = huella(p), p["id"]
+        if pid in res and res[pid].get("huella") == h:
+            r = res[pid]
+            if ((a.reintentar or a.reevaluar) and "error" in r) or (a.reevaluar and repetir(r)):
+                cola.append(p)
+            continue
+        if pid in res:
+            cambiadas += 1
+            cola.append(p)
+            continue
+        if h in por_huella:
+            oid, rec = por_huella[h]
+            res[pid] = dict(rec, id_origen=oid, banco=BANCO, huella=h)
+            reusadas += 1
+            continue
+        cola.append(p)
+    if reusadas:
+        guardar(res)
+    print(f"Preguntas: {len(L)} | a validar: {len(cola)} | reutilizadas por contenido: {reusadas} | contenido cambiado: {cambiadas}")
+    if not cola:
         resumen(L, res)
         return
     sistema = (open(PROMPT, encoding="utf-8").read() if os.path.exists(PROMPT) else PROMPT_BASE) + INSTRUCCION
@@ -219,21 +264,22 @@ def main():
     if not ix["chunks"]:
         sys.exit("No encontré .md en knowledge/. ¿Estás en ~/SIP-AI-RAG?")
     clave, espera = leer_clave(), 60.0 / a.rpm
-    for n, p in enumerate(pend, 1):
+    for n, p in enumerate(cola, 1):
         t0 = time.time()
         try:
             antes = res.get(p["id"], {}).get("veredicto")
-            res[p["id"]] = auditar(clave, sistema, p, ix)
+            r = auditar(clave, sistema, p, ix)
+            r.update({"banco": BANCO, "huella": huella(p)})
+            res[p["id"]] = r
             if antes:
                 res[p["id"]]["antes"] = antes
         except Exception as e:
-            res[p["id"]] = {"error": str(e)[:150]}
-        if n % a.guardar_cada == 0 or n == len(pend):
-            json.dump(res, open(SALIDA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-            print(f"[avance] {n}/{len(pend)}")
+            res[p["id"]] = {"error": str(e)[:150], "banco": BANCO, "huella": huella(p)}
+        if n % a.guardar_cada == 0 or n == len(cola):
+            guardar(res)
+            print(f"[avance] {n}/{len(cola)}")
         time.sleep(max(0, espera - (time.time() - t0)))
     resumen(L, res)
-
 
 def resumen(L, res):
     c = Counter(res[p["id"]].get("veredicto", "ERROR") for p in L if p["id"] in res)
@@ -246,3 +292,4 @@ def resumen(L, res):
 
 if __name__ == "__main__":
     main()
+              
