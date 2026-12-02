@@ -1,4 +1,4 @@
-# Transcripción OCR — Resolución Ministerial N.° 789-2023-MINSA
+# Resolución Ministerial N.° 789-2023-MINSA
 
 **Documento:** NTS N.° 207-MINSA/DGIESP-2023 — Norma Técnica de Salud para el Cuidado Integral de Salud de las Personas Adultas Mayores.  
 **Fuente:** PDF oficial proporcionado por el usuario, 78 páginas.  
