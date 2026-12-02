@@ -68,7 +68,7 @@ P = {x['id']: x for x in (_B['preguntas'] if isinstance(_B, dict) else _B)}
 N = collections.defaultdict(lambda: {'t': 0, 'ex': collections.Counter(), 'eje': collections.Counter(), 'tema': collections.Counter(), 's': None})
 for k, x in j.items():
     if x.get('veredicto') != 'RESPALDADA' or not x.get('fuentes') or k not in P: continue
-    s = x['fuentes'][0]; d = N[nombre(s)]
+    s = x.get('fuente_cita') or x['fuentes'][0]; d = N[nombre(s)]
     d['s'] = d['s'] or s; d['t'] += 1
     for c in P[k].get('convocatorias_origen', []): d['ex'][c] += 1
     d['eje'][P[k].get('eje', '')] += 1; d['tema'][P[k].get('tema', '')] += 1
