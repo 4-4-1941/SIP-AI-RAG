@@ -177,9 +177,16 @@ def auditar(clave, sistema, p, ix):
             r["motivo"] = "cita_no_literal_o_vacia"
             r["veredicto"] = "SIN_RESPALDO"
             cita = ""
-    return {"veredicto": r["veredicto"], "norma": r.get("norma", ""), "cita_textual": cita,
+    fuente_cita = ""
+    if cita:
+        nc = norm(cita).strip()
+        for o, c in frags:
+            if nc and nc in norm(c):
+                fuente_cita = o
+                break
+    return {"veredicto": r["veredicto"], "norma": fuente_cita or r.get("norma", ""), "cita_textual": cita,
             "explicacion": r.get("explicacion", ""), "motivo": r.get("motivo", ""),
-            "fuentes": sorted({o for o, _ in frags})}
+            "fuentes": sorted({o for o, _ in frags}), "fuente_cita": fuente_cita}
 
 
 def huella(p):
@@ -292,4 +299,3 @@ def resumen(L, res):
 
 if __name__ == "__main__":
     main()
-              
