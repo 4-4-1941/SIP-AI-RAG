@@ -28,6 +28,7 @@ MODO 2 · PARAFRASEAR UNA PREGUNTA OFICIAL
 Entrada: pregunta oficial con sus 4 alternativas y su clave.
 En este modo cita_textual y pagina van en null y parafraseada_de es el id de la pregunta oficial.
 Conserva: concepto evaluado, nivel, eje y clave (mismo contenido).
+Conserva literalmente los términos técnicos del enunciado original (por ejemplo "preconcepción", "huésped susceptible", "historia natural"); no los cambies por sinónimos ni por formas parecidas (por ejemplo "concepción" en lugar de "preconcepción").
 Cambia: contexto (edad, lugar, servicio), redacción y orden de las alternativas; los distractores pueden sustituirse por otros equivalentes de la misma categoría.
 No cambies el contenido clínico ni normativo de la correcta.
 Devuelve 1 variante. Si la entrada trae "ya_existen_de_esta_familia" (otras preguntas oficiales del mismo concepto ya parafraseadas), tu redacción debe ser claramente distinta de ellas: otro contexto y otras palabras, con el mismo concepto y la misma correcta. Si no puedes parafrasear sin alterar el contenido, devuelve {"cards": []}.
