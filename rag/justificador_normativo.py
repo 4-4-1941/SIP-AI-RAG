@@ -192,9 +192,11 @@ def auditar(clave, sistema, p, ix):
     if not r or r.get("veredicto") not in VEREDICTOS:
         raise ValueError("respuesta de IA sin formato")
     cita = str(r.get("cita_textual") or "").strip()
+    cita_ia = ""
     todo = norm(" ".join(c for _, c in frags))
     if r["veredicto"] != "SIN_RESPALDO":
         if not cita or norm(cita).strip() not in todo:
+            cita_ia = cita
             r["motivo"] = "cita_no_literal_o_vacia"
             r["veredicto"] = "SIN_RESPALDO"
             cita = ""
@@ -207,7 +209,7 @@ def auditar(clave, sistema, p, ix):
                 break
     return {"veredicto": r["veredicto"], "norma": fuente_cita or r.get("norma", ""), "cita_textual": cita,
             "explicacion": r.get("explicacion", ""), "motivo": r.get("motivo", ""),
-            "fuentes": sorted({o for o, _ in frags}), "fuente_cita": fuente_cita}
+            "fuentes": sorted({o for o, _ in frags}), "fuente_cita": fuente_cita, "cita_ia": cita_ia}
 
 
 def huella(p):
