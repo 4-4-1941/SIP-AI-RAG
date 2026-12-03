@@ -67,35 +67,56 @@ def textos_json(obj, minimo=150):
 
 
 def construir_indice():
+    import sys
+    if RAIZ not in sys.path:
+        sys.path.insert(0, RAIZ)
+    from pathlib import Path
+    from rag.chunking.chunker import chunk_document
+    from rag.ingestion.loader import Document, load_document
+
     chunks, origen = [], []
-    for base, dirs, files in os.walk(os.path.join(RAIZ, "knowledge")):
-        dirs[:] = [d for d in dirs if d not in (".git", "archive", "banco_preguntas")]
-        nombres = set(files)
-        for f in files:
-            if f.endswith(("metadata.json", "manifest.json")):
-                continue
-            # copias "(1)", "(2)" o "_2.json": se omiten solo si existe el archivo original;
-            # si la copia es la única versión, SÍ se lee
-            orig = re.sub(r"\s*\(\d+\)", "", f)
-            orig = re.sub(r"_\d\.json$", ".json", orig)
-            if orig != f and orig in nombres:
-                continue
-            ruta = os.path.join(base, f)
-            try:
-                if f.endswith(".md"):
-                    txt, nombre = open(ruta, encoding="utf-8", errors="ignore").read(), f[:-3]
-                elif f.endswith(".json"):
-                    d = json.load(open(ruta, encoding="utf-8"))
-                    txt = "\n".join(textos_json(d))
-                    nombre = (d.get("titulo") or d.get("title") or f[:-5]) if isinstance(d, dict) else f[:-5]
-                    nombre = str(nombre)[:110]
-                else:
+    omitidos = []
+    rutas = []
+    for raiz in (os.path.join(RAIZ, "knowledge"), os.path.join(RAIZ, "data", "metadata")):
+        for base, dirs, files in os.walk(raiz):
+            dirs[:] = [d for d in dirs if d not in (".git", "archive", "banco_preguntas")]
+            nombres = set(files)
+            for f in files:
+                if f.endswith(("metadata.json", "manifest.json")):
                     continue
-            except Exception:
+                orig = re.sub(r"\s*\(\d+\)", "", f)
+                orig = re.sub(r"_\d\.json$", ".json", orig)
+                if orig != f and orig in nombres:
+                    continue
+                rutas.append((base, f))
+    md_stems = {os.path.splitext(f)[0] for b, f in rutas if f.lower().endswith(".md")}
+    for base, f in rutas:
+        ruta = os.path.join(base, f)
+        stem, ext = os.path.splitext(f)
+        ext = ext.lower()
+        try:
+            if ext == ".md":
+                txt, nombre = open(ruta, encoding="utf-8", errors="ignore").read(), stem
+            elif ext == ".json":
+                d = json.load(open(ruta, encoding="utf-8"))
+                txt = "\n".join(textos_json(d))
+                nombre = str((d.get("titulo") or d.get("title") or stem) if isinstance(d, dict) else stem)[:110]
+            elif ext == ".pdf":
+                if stem in md_stems:
+                    continue
+                txt, nombre = load_document(Path(ruta)).text, stem
+            else:
                 continue
-            for c in trocear(txt):
-                chunks.append(c)
-                origen.append(nombre)
+        except Exception:
+            omitidos.append(f)
+            continue
+        if not txt or not txt.strip():
+            continue
+        doc = Document(document_id=stem, source_path=ruta, title=nombre, text=txt, metadata=None)
+        for c in chunk_document(doc, chunk_size=1500, overlap=250):
+            chunks.append(c.text)
+            origen.append(nombre)
+    print(f"Archivos omitidos por error de lectura: {len(omitidos)}")
     inv, largos = defaultdict(list), []
     for i, c in enumerate(chunks):
         t = toks(c)
