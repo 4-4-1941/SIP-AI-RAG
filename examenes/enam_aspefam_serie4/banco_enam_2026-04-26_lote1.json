@@ -1,1 +1,363 @@
-
+{
+  "banco": "ENAM 26/04/2026 — lote 1 (preguntas 1-30 menos 2, 11 y 22)",
+  "examen": "ENAM Extraordinario 26/04/2026",
+  "total": 27,
+  "excluidas_por_texto_incompleto_o_incierto": [
+    2,
+    11,
+    22
+  ],
+  "items": [
+    {
+      "numero_en_examen": 1,
+      "pregunta": "En el marco de las Funciones Esenciales de Salud Pública, usted participa en el diseño de políticas sanitarias para reducir la anemia infantil a nivel provincial. Según el ciclo de políticas descrito por la OPS. ¿Cuál es el orden correcto de las etapas que se deben seguir?",
+      "alternativas": [
+        "Acceso a intervenciones, evaluación situacional, desarrollo de políticas y asignación de recursos",
+        "Evaluación situacional, desarrollo de políticas, asignación de recursos y acceso a intervenciones",
+        "Desarrollo de políticas, asignación de recursos, evaluación situacional y acceso a intervenciones",
+        "Desarrollo de políticas, evaluación situacional, asignación de recursos y acceso a intervenciones"
+      ],
+      "correcta": 1,
+      "justificacion_tecnica": "Las etapas OPS siguen su orden lógico: diagnóstico de la situación, luego formulación de políticas, asignación de recursos y, al final, acceso a las intervenciones.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    },
+    {
+      "numero_en_examen": 3,
+      "pregunta": "Varón de 72 años, desde hace 48 horas presenta dolor abdominal tipo cólico, difuso, asociado a vómitos alimentarios que luego se vuelven biliosos. Examen: febrícula (37,8 °C); abdomen distendido, timpanismo generalizado y RHA disminuidos. Rx simple de abdomen de pie: múltiples niveles hidroaéreos, aire en la vía biliar e imagen ovoidea radiopaca en FID. ¿Cuál es el diagnóstico más probable y el manejo inicial más adecuado?",
+      "alternativas": [
+        "Colecistitis aguda litiásica y antibióticos más colecistectomía temprana por colelap",
+        "Coledocolitiasis con obstrucción y papiloesfinterotomía endoscópica con extracción de cálculo",
+        "Colangitis aguda y antibióticos EV con drenaje biliar urgente por CPRE",
+        "Íleo biliar y cirugía con enterototomía para extracción del cálculo impactado"
+      ],
+      "correcta": 3,
+      "justificacion_tecnica": "Distensión, vómitos, aire en la vía biliar y una imagen radiopaca en fosa ilíaca derecha apuntan a obstrucción intestinal por cálculo migrado; el íleo biliar exige diagnóstico radiológico y manejo quirúrgico.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    },
+    {
+      "numero_en_examen": 4,
+      "pregunta": "Lactante de 2 meses, acude a control de CRED. La madre tuvo sífilis diagnosticada al momento del parto; el recién nacido recibió tratamiento completo según protocolo. La madre está preocupada porque “a veces no se despierta con ruidos fuertes”. Al examen, el niño parpadea ante ruidos intensos, fija la mirada en el rostro de la madre y emite sonidos monótonos. Se confirma que no se le realizó tamizaje auditivo neonatal. No otra alteración. ¿Cuál es la conducta más adecuada respecto a la evaluación de su audición?",
+      "alternativas": [
+        "Indicar revaluación clínica de la audición a los 3 meses y decidir derivación a especialistas",
+        "Recomendar evitar los ruidos fuertes en el hogar y continuar controles habituales",
+        "Referir para evaluación audiológica (otoemisiones o potenciales evocados auditivos)",
+        "Indicar solo estimulación auditiva y del lenguaje en el domicilio y control en el siguiente CRED"
+      ],
+      "correcta": 2,
+      "justificacion_tecnica": "Un lactante con antecedente de exposición congénita (sífilis materna) y sin tamizaje auditivo requiere evaluación audiológica objetiva (otoemisiones o potenciales evocados) en vez de solo observación clínica.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    },
+    {
+      "numero_en_examen": 5,
+      "pregunta": "Gestante de 29 años, con parto vaginal eutócico, se encuentra en la tercera etapa del parto. Han transcurrido 70 minutos desde el nacimiento sin expulsión de la placenta. Se ha administrado 10 UI de oxitocina IM y se realizó tracción controlada del cordón. La paciente está hemodinámicamente estable y presenta sangrado escaso. ¿Cuál conducta inmediata a seguir?",
+      "alternativas": [
+        "Extracción manual de placenta bajo anestesia",
+        "Aumentar dosis de oxitocina y esperar 30 minutos más",
+        "Vigilancia hasta completar 90 minutos",
+        "Laparotomía exploratoria de emergencia"
+      ],
+      "correcta": 0,
+      "justificacion_tecnica": "Sin expulsión de placenta a los 70 minutos y con 10 UI de oxitocina ya administradas, la retención placentaria indica extracción manual bajo anestesia, aunque la paciente esté estable.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    },
+    {
+      "numero_en_examen": 6,
+      "pregunta": "Primigesta de 42 semanas, se hospitaliza para inducción de trabajo de parto. Examen: AU: 33 cm, SPP: LCI, DU: ausente. Tacto vaginal: D: 1cm, B: 30%, AP: -3, cérvix posterior de consistencia firme, membranas íntegras. Test estresante: negativo. ¿Cuál es la conducta más adecuada a seguir?",
+      "alternativas": [
+        "Amniotomía",
+        "Cesárea programada",
+        "Maduración cervical",
+        "Inducción con oxitocina"
+      ],
+      "correcta": 2,
+      "justificacion_tecnica": "Cuello desfavorable (Bishop bajo: cérvix posterior, firme, poco borrado y poco dilatado) con embarazo de 42 semanas: primero se debe madurar el cérvix antes de inducir o romper membranas.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    },
+    {
+      "numero_en_examen": 7,
+      "pregunta": "Mujer de 35 años es encontrada inconsciente en la habitación de un hotel que se estaba incendiando. Los bomberos detectan niveles elevados de monóxido de carbono en el ambiente. A su llegada al servicio de emergencia, la paciente está comatosa (Glasgow 6), hemodinámicamente estable con una PaO₂ de 98 mmHg. Se le asegura la v ía aérea con intubación m ás oxígeno suplementario al 100% sin mejor ía clínica. ¿Cuál es la siguiente intervenci ón terap éutica a considerar en este momento?",
+      "alternativas": [
+        "Traslado urgente a una cámara de oxígeno hiperbárico",
+        "Administrar hidroxocobalamina por EV",
+        "Iniciar un bolo EV de N-acetilcisteína",
+        "Comenzar una infusión EV de bicarbonato de sodio Examen Nacional de Medicina ENAM Extraordinario Domingo, 26 de abril 2026 Página 2 de 23"
+      ],
+      "correcta": 0,
+      "justificacion_tecnica": "La paciente con intoxicación por monóxido de carbono, comatosa y sin mejoría con oxígeno al 100%, cumple criterio de oxigenoterapia hiperbárica.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    },
+    {
+      "numero_en_examen": 8,
+      "pregunta": "En un centro de salud, un niño de 2 años es traído por fiebre y llanto irritativo de 24 horas de evolución. Usted sabe que el uso innecesario de antibióticos en otitis media aumenta la resistencia bacteriana en la comunidad, por lo que decide basar su decisión terapéutica en criterios diagnósticos estrictos. La otoscopía muestra aumento de presión purulenta en el oído medio, ¿Qué hallazgo adicional justificaría el uso de antibiótico?",
+      "alternativas": [
+        "Tímpano levemente eritematoso, con movilidad conservada",
+        "Abombamiento intenso y difuso de la membrana timpánica",
+        "Membrana timpánica retraída, con mango del martillo muy prominente",
+        "Tímpano opaco, de color ámbar, con burbujas de aire visibles"
+      ],
+      "correcta": 1,
+      "justificacion_tecnica": "Según criterios diagnósticos estrictos, el abombamiento intenso y difuso del tímpano indica otitis media aguda supurativa que justifica antibiótico; los otros hallazgos sugieren cuadros no bacterianos o sin supuración.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    },
+    {
+      "numero_en_examen": 9,
+      "pregunta": "Varón de 22 años que acude para control preventivo. Refiere que tuvo testículo izquierdo no descendido al nacer y fue sometido a orquidopexia a los 5 años. No fuma ni consume alcohol, niega antecedentes familiares de cáncer y no presenta síntomas actuales. Como parte del consejo sobre el riesgo de cáncer testicular. ¿Qué recomendación es la más adecuada para este paciente?",
+      "alternativas": [
+        "Indicar ecografía testicular cada 6 meses",
+        "Tranquilizarlo indicando que la orquidopexia eliminó el riesgo de cáncer testicular",
+        "Solicitar marcadores tumorales (AFP, β-hCG, LDH) cada 6 meses",
+        "Explicar que la criptorquidia incrementa el riesgo de cáncer testicular"
+      ],
+      "correcta": 3,
+      "justificacion_tecnica": "La orquidopexia reduce pero no elimina el riesgo de cáncer testicular; el consejo correcto es explicar que la criptorquidia aumenta el riesgo y que requiere autoexamen y seguimiento.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    },
+    {
+      "numero_en_examen": 10,
+      "pregunta": "Lactante de 4 meses previamente sano, acude a emergencia por dificultad respiratoria de 24 horas de evolución. Examen: FR 68 x', FC 110 x', retracciones subcostales y quejido espiratorio. A la auscultación crepitantes finos difusos en ambos campos pulmonares, sin sibilancias ni estridor. ¿Cuál es el tipo de compromiso respiratorio predominante en este paciente?",
+      "alternativas": [
+        "Obstrucción extratorácica de la vía aérea",
+        "Compromiso alvéolo intersticial",
+        "Obstrucción intratorácica de la vía aérea",
+        "Insuficiencia respiratoria de origen central"
+      ],
+      "correcta": 1,
+      "justificacion_tecnica": "Crepitantes finos difusos bilaterales, taquipnea, retracciones y quejido espiratorio en un lactante corresponden a compromiso alveolo-intersticial (bronquiolitis o neumonía), sin sibilancias ni estridor.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    },
+    {
+      "numero_en_examen": 12,
+      "pregunta": "Varón de 73 años acude al puesto de salud porque hace 1 hora sufre quemadura por fuego en ambas manos y antebrazos mientras cocinaba, refiere dolor moderado. Examen: Eritema y ampollas tensas en ambas manos y antebrazos que corresponden a una quemadura de espesor parcial (segundo grado) en 16% de la superficie corporal. ¿Cuál es la intervención inicial más apropiada en este nivel de atención?",
+      "alternativas": [
+        "Desbridamiento de ampollas, aplicación de sulfadiazina, ATB orales y referencia a hospital",
+        "Lavar con agua abundante sin romper las ampollas, cubrir con apósitos estériles, analgesia y referencia a hospital",
+        "Desbridamiento de ampollas, aplicar pomadas antibióticas, analgesia por vía oral, seguimiento ambulatorio",
+        "Cubrir la lesión con apósitos, iniciar antibióticos EV sistémicos y seguimiento diario en el centro de salud"
+      ],
+      "correcta": 1,
+      "justificacion_tecnica": "En quemaduras de segundo grado el manejo inicial es lavar con agua, no romper las ampollas, cubrir con apósito estéril, analgesia y referir al hospital por la superficie comprometida.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    },
+    {
+      "numero_en_examen": 13,
+      "pregunta": "En el tratamiento de la dislipidemia mixta, el riesgo de rabdomiólisis aumenta cuando se asocia estatinas con:",
+      "alternativas": [
+        "Fenofibratos",
+        "Ácidos omega 3",
+        "Ezetimiba",
+        "Etilo de icosapento"
+      ],
+      "correcta": 0,
+      "justificacion_tecnica": "La asociación de estatinas con fibratos aumenta el riesgo de rabdomiólisis; los demás fármacos no tienen ese efecto sinérgico relevante.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    },
+    {
+      "numero_en_examen": 14,
+      "pregunta": "Varón de 30 años, desde hace 2 días presenta náuseas, vómitos y dolor abdominal tipo cólico, más intenso en el cuadrante inferior izquierdo. Refiere 6 deposiciones diarias con moco y sangre, sin olor fétido. Examen: mucosas semisecas, T 38,5 °C, dolor a la palpación en fosa iliaca izquierda, sin signos de irritación peritoneal. Coproparasitológico: leucocitos >100/campo y hematíes; no se observan formas parasitarias. ¿Cuál es el diagnóstico etiológico más probable?",
+      "alternativas": [
+        "Diarrea secretora aguda por Escherichia coli enterotoxigénica",
+        "Diarrea inflamatoria aguda por Shigella spp",
+        "Colitis por amebiasis intestinal (Entamoeba histolytica)",
+        "Gastroenteritis viral aguda por Norovirus"
+      ],
+      "correcta": 1,
+      "justificacion_tecnica": "Fiebre, diarrea con moco y sangre, leucocitos y hematíes en el coproparasitológico, sin parásitos, son típicos de diarrea inflamatoria por Shigella.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    },
+    {
+      "numero_en_examen": 15,
+      "pregunta": "Abdomen: herida de 3 cm en hipogastrio sin sangrado externo activo con evisceración parcial del epiplón; blando, dolor leve a la palpación, sin defensa generalizada. ¿Cuál es la conducta más adecuada?",
+      "alternativas": [
+        "Indicar laparotomía exploratoria urgente",
+        "Efectuar lavado peritoneal diagnóstico",
+        "Reintroducir epiplón a la cavidad abdominal",
+        "Realizar laparoscopia diagnóstica"
+      ],
+      "correcta": 2,
+      "justificacion_tecnica": "Evisceración parcial de epiplón sin signos de peritonitis ni sangrado activo se maneja reintroduciendo el epiplón en la cavidad y evaluando la pared abdominal.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    },
+    {
+      "numero_en_examen": 16,
+      "pregunta": "Durante el primer año de la pandemia por COVID-19, las tasas de mortalidad por 100,000 habitantes se distribuyeron de manera marcadamente asimétrica entre los grupos de edad, con valores mucho más altos en adultos mayores. Para describir de forma adecuada el valor típico de estas tasas de mortalidad. ¿Cuál es la mejor medida de tendencia central que debería utilizarse?",
+      "alternativas": [
+        "Rango",
+        "Moda",
+        "Media",
+        "Mediana"
+      ],
+      "correcta": 3,
+      "justificacion_tecnica": "Con distribución marcadamente asimétrica y valores extremos, la mediana es la medida de tendencia central más robusta; la media se distorsiona por los valores altos.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    },
+    {
+      "numero_en_examen": 17,
+      "pregunta": "Lactante de 15 meses, previamente sana, con 3 días de enfermedad caracterizada por fiebre de hasta 39 °C, durante la cual presentó una convulsión febril simple. En las últimas 24 horas la fiebre ha cedido espontáneamente y la madre notó la aparición de lesiones maculares rosadas, pequeñas, no confluentes, predominantes en tronco y escasas en rostro. No presenta tos, coriza ni conjuntivitis. ¿Cuál es el diagnóstico más probable?",
+      "alternativas": [
+        "Roseola infantil",
+        "Dengue",
+        "Sarampión",
+        "Infección por Adenovirus"
+      ],
+      "correcta": 0,
+      "justificacion_tecnica": "Fiebre que cede y luego aparecen máculas rosadas no confluentes en tronco en un lactante de 15 meses sin catarro ni conjuntivitis corresponden a roseola infantil.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    },
+    {
+      "numero_en_examen": 18,
+      "pregunta": "Mujer de 35 años, hace 2 semanas sufre la pérdida de una gestación in vitro muy deseada, desde esa fecha acusa debilidad en ambas piernas con dificultad para caminar y dificultad para deglutir, lo que ha condicionado baja de peso y dependencia de los cuidados de su pareja. Refiere además cefalea opresiva leve-moderada y, en los últimos días, temblor en el miembro superior derecho y visión borrosa intermitente. Examen neurológico normal. Neuroimágenes y electromiografía normal. Se ha descartado infecciones y enfermedades autoinmunes. Es derivada a psiquiatría. ¿Cuál es el diagnóstico más probable?",
+      "alternativas": [
+        "Consumo de sustancias hormonales",
+        "Pródromos de esquizofrenia",
+        "Trastorno de conversión",
+        "Trastorno facticio impuesto a sí misma"
+      ],
+      "correcta": 0,
+      "justificacion_tecnica": "Síntomas neurológicos cambiantes con exámenes e imágenes normales, en contexto de un estrés emocional, sugieren consumo de sustancias hormonales (p. ej. tratamientos de fertilidad); la respuesta exige confirmación clínica.",
+      "estado": "clave_IA_pendiente_revision_humana; baja_confianza"
+    },
+    {
+      "numero_en_examen": 19,
+      "pregunta": "Lactante de 15 meses, lactancia materna exclusiva hasta los 10 meses, madre refiere mínima exposición solar. Es traído por retraso en la marcha. Examen: ensanchamiento de muñecas, rosario costal y genu varo. Rx de rodillas: metáfisis ensanchadas y en copa. ¿Cuál es la alteración fisiológica principal que explica las manifestaciones?",
+      "alternativas": [
+        "Incremento en la síntesis hepática de 25-hidroxivitamina D que ocasiona toxicidad y raquitismo",
+        "Aumento de la reabsorción renal de fósforo mediado por vitamina D, que favorece la hipofosfatemia y la deformidad ósea",
+        "Sobreproducción de hormona paratiroidea que incrementa la resorción ósea y genera hipercalcemia",
+        "Alteración en la mineralización ósea por disminución en la absorción intestinal de calcio y fósforo por déficit de calcitriol"
+      ],
+      "correcta": 3,
+      "justificacion_tecnica": "El déficit de vitamina D reduce la absorción intestinal de calcio y fósforo y, con ello, la mineralización ósea; por eso aparecen metáfisis ensanchadas y deformidades en el raquitismo.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    },
+    {
+      "numero_en_examen": 20,
+      "pregunta": "Secundigesta nulípara de 32 semanas, acude por rotura prematura de membranas de 8 horas de evolución, sin datos de corioamnionitis ni trabajo de parto establecido. Se decide administrar corticoides prenatales. ¿Cuál es el principal beneficio demostrado de esta intervención para el recién nacido?",
+      "alternativas": [
+        "Disminuir la incidencia de síndrome de membrana hialina",
+        "Reducir el riesgo de malformaciones renales congénitas",
+        "Prevenir la restricción del crecimiento intrauterino",
+        "Evitar la hipoplasia pulmonar asociada al oligohidramnios"
+      ],
+      "correcta": 0,
+      "justificacion_tecnica": "Los corticoides prenatales en riesgo de parto pretérmino reducen principalmente la incidencia de síndrome de dificultad respiratoria (membrana hialina) en el neonato.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    },
+    {
+      "numero_en_examen": 21,
+      "pregunta": "En un hospital público de Lima, una estudiante de medicina rota en el servicio de Infectología durante un brote de una enfermedad transmisible asociada a estigma social. Para “sensibilizar” a la población sobre la importancia del diagnóstico oportuno, decide publicar en sus redes sociales la foto de un paciente hospitalizado, tomada dentro del servicio. En la imagen no se ve el rostro, pero aparecen el nombre del paciente en la pulsera, el número de historia clínica en un documento cercano y el rótulo del servicio en el fondo, lo que permite identificarlo. La estudiante argumenta que su publicación busca “educar a la comunidad” y que no hace ningún comentario ofensivo. El paciente no fue informado ni dio su consentimiento para la toma ni para la publicación de la foto. ¿Cuál es la principal vulneración ética cometida por la estudiante?",
+      "alternativas": [
+        "Omisión de beneficencia por no informar adecuadamente sobre el tratamiento disponible",
+        "Falta de justicia al priorizar a un paciente sobre otros en el acceso a la atención",
+        "Desconocimiento de la autonomía al no solicitar consentimiento para el ingreso hospitalario",
+        "Violación del deber de confidencialidad y protección del paciente"
+      ],
+      "correcta": 3,
+      "justificacion_tecnica": "Publicar la foto con datos identificables vulnera la confidencialidad y la protección del paciente, aunque no haya comentarios ofensivos ni rostro visible.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    },
+    {
+      "numero_en_examen": 23,
+      "pregunta": "Gestante de 30 semanas, presenta insuficiencia hepática aguda grave. Ecografía Doppler: flujo placentario conservado, no hay datos de insuficiencia renal fetal. Considerando la fisiología de la eritropoyesis fetal y que la alteración hepática materno-fetal se mantiene sin corregirse. ¿Cuál de los siguientes hallazgos hematológicos en el feto o neonato inmediato sería el más esperable?",
+      "alternativas": [
+        "Hemoglobina fetal normal porque la eritropoyetina materna atraviesa la placenta y compensa la falla hepática fetal",
+        "Anemia fetal leve únicamente si se compromete también la función renal fetal, ya que el hígado no participa en la producción de eritropoyetina",
+        "Anemia fetal o neonatal por disminución de la síntesis de eritropoyetina en el hígado fetal, con reticulocitosis baja",
+        "Policitemia fetal por aumento compensatorio de producción renal de eritropoyetina, con reticulocitosis marcada"
+      ],
+      "correcta": 2,
+      "justificacion_tecnica": "La insuficiencia hepática fetal disminuye la síntesis de eritropoyetina hepática, lo que produce anemia con reticulocitosis baja.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    },
+    {
+      "numero_en_examen": 24,
+      "pregunta": "Niño de 10 años con 2 días de fiebre alta, cefalea y odinofagia intensa. Examen: ganglios cervicales anteriores bilaterales, dolorosos a la palpación; amígdalas eritematosas con exudado y petequias en el paladar blando. No tiene tos ni rinorrea; en cuello y tórax superior se observa exantema micropapular eritematoso, áspero al tacto. Resto examen normal. ¿Cuál es la conducta inmediata más adecuada?",
+      "alternativas": [
+        "Penicilina o amoxicilina por 10 días",
+        "Azitromicina por 3 días para reducir la duración de los síntomas",
+        "Solo analgésicos y esperar resultados de cultivo faríngeo",
+        "Medidas sintomáticas y observación ambulatoria"
+      ],
+      "correcta": 0,
+      "justificacion_tecnica": "Fiebre, odinofagia, exudado amigdalino, petequias y exantema escarlatiniforme en un niño de 10 años indican faringitis estreptocócica; el tratamiento de elección es penicilina o amoxicilina por 10 días.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    },
+    {
+      "numero_en_examen": 25,
+      "pregunta": "Puérpera de 3 semanas, en lactancia exclusiva, acude por fiebre y dolor en la mama izquierda. Se diagnosticó mastitis y se inició tratamiento con dicloxacilina. Luego de 72 horas, persiste febril y se palpa en el cuadrante superoexterno de la mama izquierda una masa dolorosa, fluctuante, de aproximadamente 5 cm, compatible con colección. ¿Cuál es la conducta más adecuada a seguir?",
+      "alternativas": [
+        "Drenaje de la colección asociado a antibioticoterapia",
+        "Programar mastectomía parcial de la mama afectada",
+        "Continuar antibiótico por una semana más y compresas calientes",
+        "Suspender la lactancia y cambiar a un antibiótico de mayor espectro"
+      ],
+      "correcta": 0,
+      "justificacion_tecnica": "Una colección fluctuante que persiste tras 72 horas de antibiótico requiere drenaje asociado a antibioticoterapia; la lactancia puede continuar.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    },
+    {
+      "numero_en_examen": 26,
+      "pregunta": "Mujer de 54 años acude por dolor intenso de inicio súbito en la pierna derecha desde hace 24 horas. Refiere sensación de pesadez en ambos miembros inferiores desde hace varios meses. Examen: aumento de volumen y enrojecimiento de la pierna derecha hasta el tercio proximal del muslo, con dolor a la palpación profunda de la pantorrilla y leve aumento de temperatura local. No presenta úlceras ni cambios tróficos cutáneos crónicos. ¿Cuál es el diagnóstico más probable?",
+      "alternativas": [
+        "Trombosis venosa profunda",
+        "Insuficiencia arterial periférica",
+        "Dermatopatía hipostática no ulcerada",
+        "Insuficiencia venosa periférica"
+      ],
+      "correcta": 0,
+      "justificacion_tecnica": "Dolor súbito con edema, enrojecimiento y dolor a la palpación de la pantorrilla en un cuadro agudo corresponde a trombosis venosa profunda.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    },
+    {
+      "numero_en_examen": 27,
+      "pregunta": "Primigesta de 12 semanas por FUR, acude por presentar sangrado vaginal escaso. Examen: PA 110/60 mmHg, FC: 80 x', Especuloscopía: sangrado vaginal escaso, orificio cervical externo e interno cerrado. Ecografía transvaginal: embrión de 9 semanas por longitud corono-radial, sin actividad cardíaca. ¿Cuál es el diagnóstico más probable?",
+      "alternativas": [
+        "Aborto retenido",
+        "Aborto en curso",
+        "Amenaza de aborto",
+        "Gestación anembrionaria"
+      ],
+      "correcta": 0,
+      "justificacion_tecnica": "Sangrado escaso, cérvix cerrado y embrión de 9 semanas sin actividad cardíaca en una gestación de 12 semanas corresponde a aborto retenido.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    },
+    {
+      "numero_en_examen": 28,
+      "pregunta": "Mujer de 46 años consulta por aparición progresiva, desde hace varios meses, de múltiples máculas acrómicas bien delimitadas en cara, dorso de manos y región genital. Niega prurito, dolor, descamación o lesiones previas en esas zonas. Antecedente: hipotiroidismo autoinmune en tratamiento con levotiroxina, clínicamente compensado. Examen: máculas de color “blanco tiza”, sin descamación al rascado suave. ¿Cuál es el diagnóstico más probable?",
+      "alternativas": [
+        "Pitiriasis versicolor",
+        "Hipopigmentación postinflamatoria",
+        "Hipomelanosis macular progresiva",
+        "Vitíligo"
+      ],
+      "correcta": 3,
+      "justificacion_tecnica": "Máculas acrómicas bien delimitadas, de color blanco tiza y sin descamación, en contexto autoinmune, corresponden a vitíligo.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    },
+    {
+      "numero_en_examen": 29,
+      "pregunta": "Varón de 35 años, previamente sano, es atropellado por un vehículo hace 2 horas. Refiere dolor en flanco izquierdo y orina rojiza desde el accidente. Examen: PA 105/70 mmHg, FC 92 x', FR 22 x', SatO₂ 97% ambiente. Equimosis en región lumbar izquierda, dolor a la palpación de flanco; abdomen blando, depresible, sin signos de irritación peritoneal, RHA (+). Examen de orina: hematuria macroscópica. ¿Cuál es el estudio de imagen más adecuado para identificar la lesión renal?",
+      "alternativas": [
+        "TC con contraste",
+        "Rx abdomen simple",
+        "Cistografía retrógrada",
+        "FAST"
+      ],
+      "correcta": 0,
+      "justificacion_tecnica": "Traumatismo lumbar con hematuria macroscópica y hemodinamia conservada requiere tomografía con contraste para estadificar la lesión renal.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    },
+    {
+      "numero_en_examen": 30,
+      "pregunta": "Multigesta de 36 semanas, cesareada anterior dos veces, acude por presentar súbitamente sangrado vaginal en cantidad moderada, indoloro. Examen: PA 100/60 mmHg, FC 72x', FR 18 x', AU 32 cm, LCF 144 x´. Dinámica uterina: ausente. Génito urinario: sangrado vaginal rojo rutilante en regular cantidad. ¿Cuál es el diagnóstico más probable?",
+      "alternativas": [
+        "Rotura de vasa previa",
+        "Placenta previa",
+        "Desprendimiento prematuro de placenta",
+        "Rotura uterina Examen Nacional de Medicina ENAM Extraordinario Domingo, 26 de abril 2026 Página 5 de 23"
+      ],
+      "correcta": 1,
+      "justificacion_tecnica": "Sangrado rojo rutilante indoloro en el tercer trimestre con útero sin dinámica y feto con latidos sugiere placenta previa.",
+      "estado": "clave_IA_pendiente_revision_humana"
+    }
+  ]
+}
