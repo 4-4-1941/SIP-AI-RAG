@@ -155,6 +155,29 @@ def validar(v: dict[str, Any], q: dict[str, Any]) -> str | None:
     return None
 
 
+_GENERICOS = {"existencia", "interactúan", "influyen", "influir", "poblacional", "población", "determinan",
+              "corresponde", "identificar", "concepto", "definición", "sucesión", "personas", "situación",
+              "comprende", "ocurren", "describe", "identifica", "decisión", "atención", "proceso", "respuesta"}
+
+
+def _sin_tildes(t: str) -> str:
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", str(t).lower()) if unicodedata.category(c) != "Mn")
+
+
+_GENERICOS_NT = {_sin_tildes(x) for x in _GENERICOS}
+
+
+def terminos_revisar(original: str, nueva: str) -> list[str]:
+    """Términos largos del enunciado oficial que no aparecen en la paráfrasis. Solo marca para revisión; no rechaza."""
+    presentes = set(re.findall(r"[a-z]+", _sin_tildes(nueva)))
+    faltan: list[str] = []
+    for w in re.findall(r"[a-z]+", _sin_tildes(original)):
+        if len(w) >= 9 and w not in _GENERICOS_NT and w not in presentes and w not in faltan:
+            faltan.append(w)
+    return faltan
+
+
 def armar(v: dict[str, Any], q: dict[str, Any], familia: str | None, n: int, provider: str, model: str) -> dict[str, Any]:
     opciones = [str(v["correcta"]).strip()] + [str(x).strip() for x in v["distractores"]]
     rng = random.Random(hashlib.sha256(f"{q['id']}-{n}".encode()).hexdigest())
@@ -251,7 +274,9 @@ def procesar(familias_path: Path = FAMILIAS_PATH, prompt_path: Path = PROMPT_PAT
                     ultimo_motivo = motivo
                     estado["rechazos"][motivo] = estado["rechazos"].get(motivo, 0) + 1
                     continue
-                aceptadas.append(armar(v, q, familia, 1, proveedor, modelo))
+                a_nueva = armar(v, q, familia, 1, proveedor, modelo)
+                a_nueva["terminos_revisar"] = terminos_revisar(q["enunciado"], a_nueva["enunciado"] + " " + " ".join(a_nueva["opciones"].values()))
+                aceptadas.append(a_nueva)
             estado["preguntas"] += aceptadas
             if not repetida_familia:  # si salió repetida, se reintenta en la próxima corrida con las variantes ya existentes
                 previo = hechas.get(q["id"], {})
