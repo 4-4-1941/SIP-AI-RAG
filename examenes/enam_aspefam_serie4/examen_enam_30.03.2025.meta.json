@@ -1,1 +1,17 @@
-
+{
+  "id": "examen_enam_30_03_2025",
+  "titulo": "Examen Nacional de Medicina   ENAM Primer Extraordinario - 30 de marzo del 2025  Página 1 de 22",
+  "institucion": "Asociación Peruana de Facultades de Medicina (ASPEFAM)",
+  "tipo_documento": "Examen Nacional de Medicina",
+  "archivo_origen": "examen_enam_30.03.2025.pdf",
+  "archivo_md": "examen_enam_30.03.2025.md",
+  "paginas_total": 22,
+  "total_preguntas": 180,
+  "preguntas_rango": [
+    1,
+    180
+  ],
+  "sha256": "0499a7b818051b884023785c8f73c4ef1e70ffa419cb2deb10375bf96d6f0c50",
+  "idioma": "es",
+  "estado_extraccion": "COMPLETO_SIN_CORRUPCION"
+}

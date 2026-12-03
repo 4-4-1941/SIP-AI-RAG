@@ -1,1 +1,17 @@
-
+{
+  "id": "examen_enam25042021",
+  "titulo": "Examen Nacional de Medicina   ENAM Ordinario 2020 - Domingo 25 de abril de 2021  Página 1 de 25",
+  "institucion": "Asociación Peruana de Facultades de Medicina (ASPEFAM)",
+  "tipo_documento": "Examen Nacional de Medicina",
+  "archivo_origen": "examen_enam25042021.pdf",
+  "archivo_md": "examen_enam25042021.md",
+  "paginas_total": 25,
+  "total_preguntas": 180,
+  "preguntas_rango": [
+    1,
+    180
+  ],
+  "sha256": "db55f54c5f62faa5884c032b0a2838cec5ba682b20ca172c91a2e1cbc207190f",
+  "idioma": "es",
+  "estado_extraccion": "COMPLETO_SIN_CORRUPCION"
+}

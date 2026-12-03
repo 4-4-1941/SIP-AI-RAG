@@ -1,1 +1,17 @@
-
+{
+  "id": "examen_enam_12_10_2025_preinternos",
+  "titulo": "Examen Nacional de Medicina   ENAM Ordinario - P - 12 de octubre del 2025  Página 1 de 20",
+  "institucion": "Asociación Peruana de Facultades de Medicina (ASPEFAM)",
+  "tipo_documento": "Examen Nacional de Medicina",
+  "archivo_origen": "examen_enam_12.10.2025_preinternos.pdf",
+  "archivo_md": "examen_enam_12.10.2025_preinternos.md",
+  "paginas_total": 20,
+  "total_preguntas": 180,
+  "preguntas_rango": [
+    1,
+    180
+  ],
+  "sha256": "d609aaa9c936f2262ff36d07cec5da5cb40298e3b917165687ef50f1ebbbe8b1",
+  "idioma": "es",
+  "estado_extraccion": "COMPLETO_SIN_CORRUPCION"
+}

@@ -1,1 +1,17 @@
-
+{
+  "id": "examen_enam_29082021",
+  "titulo": "Examen Nacional de Medicina   Segundo ENAM Extraordinario 2021 - Domingo 29 de agosto de 2021  Página 1 de 19",
+  "institucion": "Asociación Peruana de Facultades de Medicina (ASPEFAM)",
+  "tipo_documento": "Examen Nacional de Medicina",
+  "archivo_origen": "examen_enam_29082021.pdf",
+  "archivo_md": "examen_enam_29082021.md",
+  "paginas_total": 19,
+  "total_preguntas": 180,
+  "preguntas_rango": [
+    1,
+    180
+  ],
+  "sha256": "f85c37d7d882e74be4080e7ad7e7a8e62f43b38eda9d2e961396094831794c9f",
+  "idioma": "es",
+  "estado_extraccion": "COMPLETO_SIN_CORRUPCION"
+}

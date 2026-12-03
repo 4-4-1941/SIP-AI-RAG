@@ -1,1 +1,17 @@
-
+{
+  "id": "examen_enam_05_07_2026",
+  "titulo": "Examen Nacional de Medicina   ENAM Extraordinario - Domingo, 5 de julio del 2026  Página 1 de 23",
+  "institucion": "Asociación Peruana de Facultades de Medicina (ASPEFAM)",
+  "tipo_documento": "Examen Nacional de Medicina",
+  "archivo_origen": "examen_enam_05.07.2026.pdf",
+  "archivo_md": "examen_enam_05.07.2026.md",
+  "paginas_total": 23,
+  "total_preguntas": 180,
+  "preguntas_rango": [
+    1,
+    180
+  ],
+  "sha256": "ae7952b1103428b45d53474219e7c3bf2050262aabc5853765a211c7889e2464",
+  "idioma": "es",
+  "estado_extraccion": "COMPLETO_SIN_CORRUPCION"
+}

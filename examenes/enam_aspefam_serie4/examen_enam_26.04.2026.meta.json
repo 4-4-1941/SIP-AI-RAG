@@ -1,1 +1,17 @@
-
+{
+  "id": "examen_enam_26_04_2026",
+  "titulo": "Examen Nacional de Medicina   ENAM Extraordinario - Domingo, 26 de abril 2026  Página 1 de 23",
+  "institucion": "Asociación Peruana de Facultades de Medicina (ASPEFAM)",
+  "tipo_documento": "Examen Nacional de Medicina",
+  "archivo_origen": "examen_enam_26.04.2026.pdf",
+  "archivo_md": "examen_enam_26.04.2026.md",
+  "paginas_total": 23,
+  "total_preguntas": 180,
+  "preguntas_rango": [
+    1,
+    180
+  ],
+  "sha256": "bd36830351030c3db7afe35a4cabfb924f5513126dad95797b7b6fad4301e3a2",
+  "idioma": "es",
+  "estado_extraccion": "COMPLETO_SIN_CORRUPCION"
+}

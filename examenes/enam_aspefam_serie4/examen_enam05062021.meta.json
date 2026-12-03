@@ -1,1 +1,17 @@
-
+{
+  "id": "examen_enam05062021",
+  "titulo": "Examen Nacional de Medicina   Primer ENAM Extraordinario 2021 - Sábado 05 de junio de 2021  Página 1 de 19",
+  "institucion": "Asociación Peruana de Facultades de Medicina (ASPEFAM)",
+  "tipo_documento": "Examen Nacional de Medicina",
+  "archivo_origen": "examen_enam05062021.pdf",
+  "archivo_md": "examen_enam05062021.md",
+  "paginas_total": 19,
+  "total_preguntas": 180,
+  "preguntas_rango": [
+    1,
+    180
+  ],
+  "sha256": "d808db1d950f8c7ad1052cf54fc9828035e5329d8d8c6726e611feec8bf6ce0a",
+  "idioma": "es",
+  "estado_extraccion": "COMPLETO_SIN_CORRUPCION"
+}

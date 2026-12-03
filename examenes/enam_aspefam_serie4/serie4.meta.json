@@ -1,1 +1,23 @@
-
+{
+  "id": "ASPEFAM_SERIE4_COMPETENCIAS_INTERNADO_2020",
+  "titulo": "Competencias esenciales a lograr en el Internado de Medicina: Perfil mínimo, Estándares de Competencia e Instrumentos de Evaluación",
+  "institucion": "Asociación Peruana de Facultades de Medicina (ASPEFAM)",
+  "editor": "Dr. Carlos G. Salcedo Espinoza",
+  "anio_publicacion": 2020,
+  "tipo_documento": "Marco Normativo / Perfil y Estándares de Competencias Médicas",
+  "archivo_origen": "serie4.pdf",
+  "archivo_md": "serie4.md",
+  "paginas_total": 206,
+  "sha256": "a15ec1c5c17160fb69a53e6352b21190d6f0922db20e8a77a524310875985683",
+  "idioma": "es",
+  "competencias_principales": [
+    "Atención de patologías clínicas",
+    "Atención de patologías quirúrgicas",
+    "Atención de patologías gíneco-obstétricas",
+    "Atención de patologías pediátricas",
+    "Atención en emergencias y urgencias",
+    "Salud pública y vigilancia epidemiológica",
+    "Comunicación efectiva y bioética"
+  ],
+  "estado_extraccion": "COMPLETO_CON_TABLAS_MARKDOWN"
+}

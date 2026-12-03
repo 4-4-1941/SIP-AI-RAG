@@ -1,1 +1,17 @@
-
+{
+  "id": "examen_enam_17_03_2024",
+  "titulo": "Examen Nacional de Medicina   ENAM Primer Extraordinario - 17 de marzo de 2024  Página 1 de 22",
+  "institucion": "Asociación Peruana de Facultades de Medicina (ASPEFAM)",
+  "tipo_documento": "Examen Nacional de Medicina",
+  "archivo_origen": "examen_enam_17.03.2024.pdf",
+  "archivo_md": "examen_enam_17.03.2024.md",
+  "paginas_total": 22,
+  "total_preguntas": 180,
+  "preguntas_rango": [
+    1,
+    180
+  ],
+  "sha256": "536a22189deac409d84a566c63af08af5211674624af9f63e0117315befc80bd",
+  "idioma": "es",
+  "estado_extraccion": "COMPLETO_SIN_CORRUPCION"
+}
