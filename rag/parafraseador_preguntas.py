@@ -47,6 +47,7 @@ PISTAS = {
     "largo_alternativa": "cada alternativa debe tener de 1 a 7 palabras",
     "formato_incompleto": "entrega una correcta y exactamente 3 distractores, con todos los campos",
     "clave_cambiada": "la correcta debe conservar el mismo contenido de clave_texto",
+    "termino_tecnico_perdido": "la paráfrasis cambió términos técnicos del original; escríbelos exactamente como aparecen en la pregunta oficial",
     "largo_enunciado": "el enunciado debe tener de 25 a 55 palabras",
     "igual_al_original": "cambia el contexto y las palabras del enunciado",
     "alternativas_repetidas": "las 4 alternativas deben ser distintas entre sí",
@@ -152,6 +153,10 @@ def validar(v: dict[str, Any], q: dict[str, Any]) -> str | None:
         return "clave_cambiada"
     if fe.token_similarity(enun, q["enunciado"]) >= 0.90:
         return "igual_al_original"
+    palabras_clave = [w for w in re.findall(r"[a-z]+", _sin_tildes(q.get("clave_texto", ""))) if len(w) >= 6 and w not in _GENERICOS_NT]
+    presentes_clave = set(re.findall(r"[a-z]+", _sin_tildes(correcta)))
+    if any(w not in presentes_clave for w in palabras_clave):  # la correcta debe conservar las palabras de contenido de la clave oficial
+        return "termino_tecnico_perdido"
     return None
 
 
