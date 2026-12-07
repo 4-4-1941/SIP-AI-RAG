@@ -1,0 +1,529 @@
+{
+  "metadata": {
+    "id": "RM-n-1064-2023-minsa",
+    "nombre_archivo": "RM-n-1064-2023-minsa.json",
+    "documento_fuente": "RM-n-1064-2023-minsa.pdf",
+    "titulo": "Resolución Ministerial N.° 1064-2023/MINSA",
+    "tipo_documento": "Resolución Ministerial",
+    "numero": "1064-2023/MINSA",
+    "institucion": "Ministerio de Salud del Perú",
+    "fecha_emision": "2023-11-10",
+    "materia": "Aprobación de la Norma Técnica de Salud N.° 209-MINSA/CDC-2023, Norma Técnica de Salud para la Vigilancia Epidemiológica de la Enfermedad Renal Crónica Terminal",
+    "norma_aprobada": "NTS N.° 209-MINSA/CDC-2023",
+    "organo_tecnico": "Centro Nacional de Epidemiología, Prevención y Control de Enfermedades (CDC)",
+    "anexos": 6,
+    "paginas_pdf": 19,
+    "paginas_norma_impresas": "1-16",
+    "idioma": "es",
+    "pais": "Perú",
+    "estado_vigencia": "No determinado únicamente con el PDF proporcionado; verificar modificatorias o derogación en fuente oficial antes de afirmar vigencia",
+    "temas": [
+      "Enfermedad renal crónica terminal (ERC-t)",
+      "Vigilancia epidemiológica",
+      "Terapia de diálisis crónica",
+      "Hemodiálisis crónica",
+      "Diálisis peritoneal crónica",
+      "Registro hospitalario de diálisis",
+      "Indicadores epidemiológicos",
+      "Calidad de datos",
+      "Confidencialidad y protección de datos personales",
+      "Seguimiento de pacientes",
+      "Trasplante renal",
+      "Manejo conservador"
+    ],
+    "subtemas": [
+      "Identificación y registro de casos incidentes y prevalentes",
+      "Definiciones operativas",
+      "Acrónimos",
+      "Confidencialidad de la información",
+      "Control de calidad de datos",
+      "Análisis y difusión de información",
+      "Responsabilidades por nivel",
+      "Complicaciones de diálisis",
+      "Ficha de captación",
+      "Ficha de seguimiento",
+      "Flujo de información"
+    ]
+  },
+  "resumen_normativo": {
+    "objeto_resolucion": "Aprobar la NTS N.° 209-MINSA/CDC-2023, Norma Técnica de Salud para la Vigilancia Epidemiológica de la Enfermedad Renal Crónica Terminal, que como anexo forma parte integrante de la Resolución Ministerial y se publica en la sede digital del Ministerio de Salud.",
+    "articulos": [
+      {
+        "articulo": "Artículo 1",
+        "contenido": "Aprobar la NTS N.° 209-MINSA/CDC-2023, Norma Técnica de Salud para la Vigilancia Epidemiológica de la Enfermedad Renal Crónica Terminal, que como Anexo forma parte integrante de la presente Resolución Ministerial, y que se publica en la sede digital del Ministerio de Salud."
+      },
+      {
+        "articulo": "Artículo 2",
+        "contenido": "Encargar a la Oficina de Transparencia y Anticorrupción de la Secretaría General la publicación de la presente Resolución Ministerial y su Anexo en la sede digital del Ministerio de Salud."
+      }
+    ],
+    "formula_final": "Regístrese, comuníquese y publíquese.",
+    "firmante": "César Henry Vásquez Sánchez, Ministro de Salud",
+    "considerandos_clave": [
+      "La Ley N.° 26842, Ley General de Salud, reconoce la salud como condición indispensable del desarrollo humano y medio fundamental para alcanzar el bienestar individual y colectivo.",
+      "El Ministerio de Salud ejerce la rectoría del Sector Salud y tiene funciones de normar, supervisar y evaluar la política nacional y sectorial de salud.",
+      "El CDC es el órgano desconcentrado responsable de gestionar la vigilancia epidemiológica e inteligencia sanitaria.",
+      "La RM N.° 862-2022/MINSA aprobó el Plan Nacional de Atención Integral de la Enfermedad Renal Crónica.",
+      "El CDC propuso aprobar una norma técnica para estandarizar la vigilancia epidemiológica de la ERC terminal a partir de los registros hospitalarios de pacientes en Terapia de Diálisis Crónica."
+    ]
+  },
+  "norma_tecnica": {
+    "titulo": "Norma Técnica de Salud para la Vigilancia Epidemiológica de la Enfermedad Renal Crónica Terminal",
+    "codigo": "NTS N.° 209-MINSA/CDC-2023",
+    "finalidad": "Contribuir a mejorar la atención, control y manejo de los pacientes con Enfermedad Renal Crónica en fase terminal (ERC-t) en el Perú, y a la adopción de medidas preventivo-promocionales según el nivel de atención.",
+    "objetivo_general": "Estandarizar el proceso de vigilancia epidemiológica especializada en ERC-t a partir de los registros hospitalarios de pacientes en Terapia de Diálisis Crónica (TDC) a nivel nacional.",
+    "objetivos_especificos": [
+      "Estandarizar los criterios técnicos para la vigilancia epidemiológica de la ERC-t.",
+      "Establecer los procedimientos para la vigilancia epidemiológica de la ERC-t.",
+      "Establecer el reporte de pacientes en TDC para la vigilancia epidemiológica de la ERC-t."
+    ],
+    "ambito_aplicacion": "Aplicación obligatoria en establecimientos de salud públicos del Ministerio de Salud, Seguro Social de Salud - EsSalud, Fuerzas Armadas, Policía Nacional del Perú, Gobiernos Regionales y Locales, y establecimientos privados y mixtos del Sector Salud que cuenten con UPSS de Diálisis y servicios médicos de apoyo que brinden dicho servicio.",
+    "base_legal": [
+      "Ley N.° 26842, Ley General de Salud, y modificatorias.",
+      "Ley N.° 27867, Ley Orgánica de Gobiernos Regionales, y modificatorias.",
+      "Ley N.° 27972, Ley Orgánica de Municipalidades, y modificatorias.",
+      "Ley N.° 28189, Ley General de donación y trasplante de órganos y/o tejidos humanos, y modificatorias.",
+      "Ley N.° 29733, Ley de protección de datos personales, y modificatoria.",
+      "Ley N.° 30846, Ley que crea el Plan Nacional de Cuidados Paliativos para Enfermedades Oncológicas y No Oncológicas.",
+      "Ley N.° 30885, Ley que establece la conformación y el funcionamiento de las Redes Integradas de Salud (RIS).",
+      "Decreto Legislativo N.° 1161, Ley de Organización y Funciones del Ministerio de Salud, y modificatorias.",
+      "Decreto Supremo N.° 014-2005-SA, Reglamento de la Ley General de Donación y Trasplante de Órganos y/o Tejidos Humanos, y modificatorias.",
+      "Decreto Supremo N.° 013-2006-SA, Reglamento de Establecimientos de Salud y Servicios Médicos de Apoyo, y modificatoria.",
+      "Decreto Supremo N.° 008-2017-SA, Reglamento de Organización y Funciones del Ministerio de Salud, y modificatorias.",
+      "Decreto Supremo N.° 019-2020-SA, Reglamento de la Ley N.° 30885.",
+      "RM N.° 544-2007/MINSA, establecimientos de salud especializados para el abordaje de daños no transmisibles.",
+      "RM N.° 589-2007/MINSA, Plan Nacional Concertado de Salud.",
+      "RM N.° 546-2011/MINSA, NTS N.° 021-MINSA/DGSP-V.03, Categorías de Establecimientos del Sector Salud.",
+      "RM N.° 826-2021/MINSA, Normas para la Elaboración de Documentos Normativos del Ministerio de Salud."
+    ],
+    "disposiciones_generales": {
+      "definiciones_operativas": [
+        {
+          "termino": "Acceso vascular",
+          "definicion": "Sistema que permite el abordaje seguro y continuo al sistema vascular para ejecutar una sesión adecuada de hemodiálisis, reduciendo riesgos de complicaciones. Los accesos vasculares son temporales y definitivos; la técnica estándar es la creación de una Fístula Arterio-Venosa (FAV)."
+        },
+        {
+          "termino": "Adecuación de diálisis (Diálisis adecuada)",
+          "definicion": "Correlación entre la prescripción médica de cualquier modalidad de diálisis con los resultados del paciente y que satisfaga los requisitos de eficacia, con adecuada tolerancia, que reduzca el riesgo de complicaciones y de muerte, y que mejore la calidad de vida del paciente."
+        },
+        {
+          "termino": "Caso de ERC-t",
+          "definicion": "Paciente con indicación de inicio de cualquier modalidad de Terapia de Diálisis Crónica que garantice su sobrevivencia."
+        },
+        {
+          "termino": "Caso nuevo o caso incidente de ERC-t",
+          "definicion": "Paciente que es el caso de ERC-t que se registra al momento de iniciar cualquier modalidad de Terapia de Diálisis Crónica."
+        },
+        {
+          "termino": "Caso prevalente o continuador de ERC-t",
+          "definicion": "Paciente con ERC-t que ya se encuentra recibiendo cualquier modalidad de Terapia de Diálisis Crónica al momento de su registro."
+        },
+        {
+          "termino": "Causa de fallecimiento del paciente con ERC-t en Terapia de Diálisis Crónica",
+          "definicion": "Causa básica de muerte de un paciente durante el tratamiento de ERC-t con cualquier modalidad de Terapia de Diálisis Crónica. Puede ser inherente a la terapia (complicación, infección) o externa a la terapia de diálisis."
+        },
+        {
+          "termino": "Comorbilidad",
+          "definicion": "Enfermedades concomitantes del paciente con ERC-t al momento de inicio de tratamiento de la TDC. Pueden ser hipertensión, diabetes, enfermedad vascular periférica, tuberculosis, VIH, cáncer y otras."
+        },
+        {
+          "termino": "Complicaciones asociadas a la Diálisis Peritoneal Crónica (DPC)",
+          "definicion": "Complicaciones derivadas del procedimiento, durante el procedimiento o como consecuencia de la exposición prolongada. Son agudas y crónicas (Anexo 1)."
+        },
+        {
+          "termino": "Complicaciones asociadas a la Hemodiálisis Crónica (HDC)",
+          "definicion": "Complicaciones derivadas del procedimiento, durante el procedimiento o como consecuencia de la exposición prolongada. Son agudas y crónicas (Anexo 2)."
+        },
+        {
+          "termino": "Diálisis",
+          "definicion": "Proceso de difusión selectiva a través de una membrana que separa moléculas de diferente tamaño; permite el paso de una sustancia desde un compartimiento de elevada concentración a otro de baja concentración."
+        },
+        {
+          "termino": "Diálisis peritoneal (DP)",
+          "definicion": "Método de depuración sanguínea extrarrenal de solutos y toxinas. Usa el lecho fisiológico del peritoneo como membrana semipermeable; permite el paso de agua y solutos desde capilares sanguíneos peritoneales al espacio peritoneal con líquido dializado, que se desecha periódicamente."
+        },
+        {
+          "termino": "Donante",
+          "definicion": "Sujeto que autoriza, de acuerdo con la ley, la disposición de sus órganos y tejidos para efectos del trasplante; puede ser un donante vivo o cadavérico."
+        },
+        {
+          "termino": "Fuentes primarias de información para el registro de diálisis",
+          "definicion": "Documentos de donde se obtienen los datos de los pacientes a ser registrados: historia clínica, hojas de referencia de IAFAS y hojas de registro del procedimiento de hemodiálisis y/o diálisis peritoneal en IPRESS."
+        },
+        {
+          "termino": "Hemodiálisis (HD)",
+          "definicion": "Interacción a través de una membrana semipermeable de la sangre del paciente y una solución fisiológica balanceada de solutos mediante difusión y ultrafiltración. Es una técnica de depuración extracorpórea que suple parcialmente funciones renales de excretar agua y solutos y regular equilibrio ácido-base y electrolitos; no suple funciones endocrinas ni metabólicas renales."
+        },
+        {
+          "termino": "Interoperabilidad",
+          "definicion": "Capacidad de diferentes sistemas de tecnología de información y aplicaciones de software para comunicar e intercambiar datos con exactitud, efectividad y consistencia, y utilizarlos. En vigilancia epidemiológica, permite a los sistemas de información en salud interactuar para compartir datos clínicos y epidemiológicos según la ficha de vigilancia. Se desarrolla conforme a la Ley de Gobierno Digital, Decreto Legislativo N.° 1412."
+        },
+        {
+          "termino": "Manejo conservador de la ERC-t",
+          "definicion": "Opción terapéutica de manejo médico de la ERC-t elegida luego de que el paciente y su familia reciben información detallada sobre las modalidades existentes: hemodiálisis crónica, diálisis peritoneal crónica, trasplante renal y tratamiento conservador."
+        },
+        {
+          "termino": "Médico tratante",
+          "definicion": "Profesional médico competente en el manejo del problema de salud del paciente o usuario, que conduce el diagnóstico y tratamiento. La norma precisa responsabilidades cuando hay equipos médicos, hospitalización o traslado entre servicios."
+        },
+        {
+          "termino": "Mortalidad",
+          "definicion": "Fallecimiento del paciente después del inicio de alguna modalidad de las TDC, por cualquier etiología."
+        },
+        {
+          "termino": "Paciente en lista de espera",
+          "definicion": "Paciente con ERC-t sin contraindicación para recibir donación de órganos y que se encuentra en la lista oficial de espera del órgano apropiado."
+        },
+        {
+          "termino": "Registro Hospitalario de Diálisis (RHD)",
+          "definicion": "Registro de diálisis que se realiza a nivel de la IPRESS que brinda cualquier modalidad de TDC."
+        },
+        {
+          "termino": "Responsable del Registro Hospitalario de Diálisis",
+          "definicion": "Médico tratante del paciente con ERC-t; puede ser el médico nefrólogo, médico internista, pediatra u otro médico debidamente capacitado que atiende en la unidad o centro de hemodiálisis o unidad de diálisis peritoneal."
+        },
+        {
+          "termino": "Seguimiento del caso en el Sistema de Vigilancia de la ERC-t",
+          "definicion": "Recolección de información de pacientes en TDC previamente registrados como casos incidentes o prevalentes, y su registro en el aplicativo web. La información consta en el Anexo 5."
+        },
+        {
+          "termino": "Terapia de Reemplazo de la Función Renal (TRR)",
+          "definicion": "Modalidad de tratamiento para sustituir la función renal. Las principales modalidades son hemodiálisis, diálisis peritoneal y trasplante renal; las terapias se brindan en forma crónica como HDC y DPC."
+        },
+        {
+          "termino": "Trasplante renal (TR)",
+          "definicion": "Procedimiento terapéutico que consiste en reemplazar un riñón no funcionante por otro riñón sano procedente de donante vivo o cadavérico."
+        },
+        {
+          "termino": "Trazadores de la Vigilancia Epidemiológica de la ERC-t",
+          "definicion": "Indicadores básicos indispensables para efectuar vigilancia epidemiológica de ERC-t mediante medidas de frecuencia de enfermedad, tasas de morbimortalidad, eficiencia y calidad de servicios suministrados a pacientes en TDC (Anexo 3)."
+        },
+        {
+          "termino": "Vigilancia epidemiológica de ERC-t",
+          "definicion": "Proceso sistemático y continuo de recojo de información de diferentes fuentes sobre la ERC-t, cuya fuente principal es el Registro de Diálisis. Ejecuta análisis, interpreta, genera indicadores y disemina información para implementar, monitorear y evaluar estrategias de prevención y control."
+        }
+      ]
+    },
+    "acronimos": {
+      "CDC": "Centro Nacional de Epidemiología, Prevención y Control de Enfermedades",
+      "CICr": "Aclaramiento de creatinina semanal",
+      "DIRESA": "Dirección Regional de Salud",
+      "DIRIS": "Dirección de Redes Integradas de Salud",
+      "DP": "Diálisis peritoneal",
+      "DPC": "Diálisis peritoneal crónica",
+      "ERC-t": "Enfermedad renal crónica en fase terminal",
+      "FAV": "Fístula arterio-venosa",
+      "FISSAL": "Fondo Intangible Solidario de Salud",
+      "FRR": "Función renal residual",
+      "GERESA": "Gerencia Regional de Salud",
+      "HB": "Hepatitis B",
+      "HBsAg": "Antígeno de superficie",
+      "HD": "Hemodiálisis",
+      "HDC": "Hemodiálisis crónica",
+      "HIS": "Sistema de información hospitalario",
+      "HTLV-1": "Virus linfotrópico humano de células T tipo 1",
+      "IAFAS": "Instituciones Administradoras de Fondos de Aseguramiento en Salud",
+      "IPRESS": "Instituciones Prestadoras de Servicios de Salud",
+      "ICP": "Índice de catabolismo proteico",
+      "Kt/V": "Indicador de la dosis de diálisis prescrita al paciente",
+      "PCR": "Proteína C reactiva",
+      "RD": "Registro de Diálisis",
+      "RIS": "Redes Integradas de Salud",
+      "SIS": "Seguro Integral de Salud",
+      "TDC": "Terapia de Diálisis Crónica",
+      "TEP": "Test de equilibrio peritoneal",
+      "TGO": "Transaminasa glutámica oxalacética",
+      "TGP": "Transaminasa glutámica pirúvica",
+      "TR": "Trasplante renal",
+      "TRC": "Tasa de recirculación",
+      "TRR": "Terapia de reemplazo renal",
+      "TRU": "Tasa de reducción de urea",
+      "UPSS": "Unidad Productora de Servicios de Salud",
+      "VIH": "Virus de la inmunodeficiencia humana"
+    },
+    "confidencialidad": [
+      "Solo el establecimiento que atiende al paciente con ERC-t tiene acceso a datos personales identificables del paciente.",
+      "Luego del registro, los datos personales, demográficos, epidemiológicos y clínicos generan un código único para identificar al paciente en cualquier establecimiento.",
+      "El CDC accede al código único y a datos demográficos, clínicos o epidemiológicos; no a datos personales identificables.",
+      "El código único permite identificar duplicados entre establecimientos; el sistema debe detectarlos y advertir al establecimiento donde se está registrando el paciente.",
+      "La descarga de bases de datos permite acceso únicamente a datos de libre uso, estadísticos y anonimizados, sin datos personales.",
+      "El cumplimiento corresponde al jefe del establecimiento y al personal asistencial y administrativo que participa en la atención."
+    ]
+  },
+  "disposiciones_especificas": {
+    "identificacion_y_registro": [
+      "Los casos incidentes y prevalentes se identifican en UPSS de hospitalización, emergencia, consulta externa, UCI, Unidad de Cuidados Intermedios, Centros de Hemodiálisis y Diálisis Peritoneal Crónica, entre otras UPSS o servicios donde el paciente recibe atención.",
+      "El médico tratante identifica y registra los casos nuevos que ingresan a un programa de diálisis (incidentes) y los pacientes que ya reciben TDC (prevalentes), en las áreas referenciadas en la norma.",
+      "El médico tratante registra al paciente en el aplicativo virtual del CDC disponible en su sitio web y en la ficha de vigilancia (Anexos 4 y 5).",
+      "Para registro y seguimiento, el médico responsable cuenta con usuario y contraseña proporcionados por el CDC."
+    ],
+    "control_calidad_datos": [
+      "La Oficina de Epidemiología o Inteligencia Sanitaria del establecimiento realiza semanalmente el control de calidad de los datos registrados.",
+      "El responsable regional supervisa la calidad de datos de los establecimientos, detecta omisiones e inconsistencias y coordina la subsanación mensualmente.",
+      "El CDC procesa indicadores epidemiológicos y reporta omisiones e inconsistencias a GERESA/DIRESA/DIRIS trimestralmente."
+    ],
+    "seguimiento": [
+      "Cada caso registrado tiene seguimiento periódico de variables clínicas y de laboratorio según el Anexo 5; algunas variables son mensuales, trimestrales, otras cada seis meses y otras anuales.",
+      "Los eventos durante seguimiento de HDC y DPC —hospitalización, cambio de modalidad, cambio de acceso vascular, cambios de catéter peritoneal, fallecimiento, abandono, transferencia, infecciones del orificio y peritonitis— se registran continuamente, en un periodo no mayor de dos semanas desde ocurrido el evento."
+    ],
+    "analisis_indicadores_difusion": [
+      "La Oficina de Epidemiología o Inteligencia Sanitaria analiza los datos del Registro de Diálisis, prepara informe técnico y lo remite al jefe del servicio y a la DIRIS/DIRESA/GERESA (Anexo 6).",
+      "Las oficinas regionales analizan las bases de datos, preparan informe técnico y lo remiten a la Dirección General de su institución y a establecimientos de su jurisdicción.",
+      "A nivel nacional, el CDC analiza la información, elabora reportes semestrales, los remite al Despacho Ministerial y los difunde en su sala situacional web.",
+      "El CDC solicita a DIGDOT indicadores de trasplante renal para completar información epidemiológica: tasa de trasplantes renales ejecutados, número de pacientes trasplantados según tipo de donante y tasa de trasplantados con riñón funcionante en un periodo.",
+      "El sistema debe mantener interoperabilidad con SIS, FISSAL, Registro de Diálisis de EsSalud, Fuerzas Armadas, Policía Nacional, HIS y entidades privadas."
+    ],
+    "organizacion_registro": [
+      "El establecimiento conserva la información de cada paciente y cautela su seguridad; remite información clínica anonimizada para vigilancia epidemiológica y estadística según solicitud.",
+      "DIRIS, DIRESA, GERESA y la Red acceden a información estadística y no individualizada.",
+      "El CDC accede a información estadística y anonimizada, nunca a datos personales.",
+      "Los accesos se restringen en cada instancia y se debe respetar la Ley N.° 29733 y la directiva de tratamiento de datos personales relacionados con la salud."
+    ],
+    "responsabilidades": {
+      "nivel_nacional": "MINSA, a través del CDC, difunde la NTS a nivel regional, subsectores EsSalud, Sanidad de las Fuerzas Armadas, Policía Nacional, Sector Privado y otros; brinda asistencia técnica, monitorea y supervisa su cumplimiento.",
+      "nivel_regional": "DIRESA/GERESA/DIRIS, RIS o quien haga sus veces difunden, implementan, supervisan y brindan asistencia técnica en su ámbito.",
+      "nivel_local": "Directores o jefes de IPRESS públicas y privadas o quien haga sus veces, con UPSS de diálisis, son responsables de implementar y aplicar la NTS."
+    },
+    "disposicion_final": "El incumplimiento de las disposiciones por funcionarios, jefes, trabajadores profesionales y no profesionales de salud se sanciona según normatividad legal y/o institucional vigente.",
+    "anexos_listados": [
+      "Anexo N.° 01: Complicaciones asociadas a la Diálisis Peritoneal Crónica.",
+      "Anexo N.° 02: Complicaciones asociadas a la Hemodiálisis Crónica.",
+      "Anexo N.° 03: Indicadores de Vigilancia Epidemiológica de la ERC-t en TDC.",
+      "Anexo N.° 04: Ficha de captación del caso incidente o prevalente.",
+      "Anexo N.° 05: Ficha de seguimiento de casos.",
+      "Anexo N.° 06: Flujo de la información para la Vigilancia de la ERC-t en TDC."
+    ]
+  },
+  "tablas_y_formatos": {
+    "anexo_01": {
+      "titulo": "Complicaciones asociadas a la Diálisis Peritoneal Crónica",
+      "pagina_pdf": 14,
+      "pagina_norma": 10,
+      "columnas": [
+        "Complicaciones agudas",
+        "Complicaciones crónicas"
+      ],
+      "filas": [
+        [
+          "Peritonitis",
+          "Peritonitis esclerosante"
+        ],
+        [
+          "Hipotensión",
+          "Hipertensión"
+        ],
+        [
+          "Obstrucción del catéter",
+          "Dislipidemia"
+        ],
+        [
+          "Infección del túnel",
+          "Hiperglicemia y Diabetes"
+        ]
+      ]
+    },
+    "anexo_02": {
+      "titulo": "Complicaciones asociadas a la Hemodiálisis Crónica",
+      "pagina_pdf": 14,
+      "pagina_norma": 10,
+      "columnas": [
+        "Complicaciones agudas",
+        "Complicaciones crónicas"
+      ],
+      "filas": [
+        [
+          "Hipotensión",
+          "Infección por Hepatitis B y C"
+        ],
+        [
+          "Hemorragias",
+          "Infección por el Virus HTLV-1"
+        ],
+        [
+          "Reacciones alérgicas a desinfectantes",
+          "Amiloidosis secundaria"
+        ],
+        [
+          "Reacción a pirógenos",
+          "Enfermedad quística renal adquirida"
+        ],
+        [
+          "Síndrome de agua dura",
+          "Espondilo artropatías crónicas"
+        ],
+        [
+          "Embolia aérea",
+          "Enfermedad mineral ósea"
+        ],
+        [
+          "Bacteriemias",
+          "Polineuropatía"
+        ],
+        [
+          "Infecciones del acceso vascular",
+          "Pericarditis"
+        ],
+        [
+          "Síndrome de desequilibrio en diálisis",
+          "Síndrome malnutrición inflamación"
+        ]
+      ]
+    },
+    "anexo_03": {
+      "titulo": "Indicadores de Vigilancia Epidemiológica de la ERC-t en TDC",
+      "pagina_pdf": 15,
+      "pagina_norma": 11,
+      "columnas": [
+        "Indicador",
+        "Fórmula",
+        "Observaciones",
+        "Alcance"
+      ],
+      "filas": [
+        [
+          "Tasa de prevalencia de TDC",
+          "Número de personas con ERC-t en tratamiento con terapia de hemodiálisis o diálisis peritoneal crónica / Por millón de población (pmp)",
+          "Número de pacientes vivos en tratamiento con cualquier modalidad de TDC al 31 de diciembre del año, expresado por millón de población en riesgo",
+          "Nacional; Regional; Institucional"
+        ],
+        [
+          "Tasa de incidencia acumulada anual de pacientes en TDC",
+          "Casos nuevos de pacientes que ingresan por primera vez para recibir cualquier modalidad de TDC en el periodo de estudio / millón de población",
+          "Número de casos nuevos de ERC-t que ingresan al programa de diálisis o cualquier modalidad de TDC dividido por la población en riesgo de tener el atributo o la enfermedad hasta el 31 de diciembre de cada año",
+          "Nacional; Regional; Institucional"
+        ],
+        [
+          "Tasa de abandono en el programa o en la cohorte de pacientes en TDC; tasa ajustada a PAR",
+          "Número de pacientes que abandonan la TDC entre el número total de pacientes al 31 de diciembre de cada año",
+          "La tasa se expresa en porcentajes (%) o tasa por 100 pacientes en riesgo. Tasa general y por modalidad de TDC",
+          "Nacional; Regional"
+        ],
+        [
+          "Tasa de mortalidad anual bruta, en la cohorte de pacientes en TDC",
+          "Número de pacientes fallecidos en el programa entre el número total de pacientes registrados en el periodo de observación de un año",
+          "La tasa es expresada en porcentajes (%). Tasa general y por modalidad de TDC",
+          "Nacional; Regional; Institucional"
+        ],
+        [
+          "Tasa de seroconversión para Hepatitis B, C, HIV de la cohorte de pacientes en HDC",
+          "Número de pacientes que sero-convierten dividido entre el periodo de observación total de todos los pacientes de la cohorte de hemodiálisis (PAR) ajustado a 100 PAR",
+          "Tasa de seroconversión ajustadas a 100 paciente año en riesgo (PAR); por tipo de hepatitis, VIH",
+          "Nacional; Regional; Institucional"
+        ]
+      ]
+    },
+    "anexo_04": {
+      "titulo": "Vigilancia Epidemiológica de la Enfermedad Renal Crónica. Ficha de captación del caso incidente o prevalente",
+      "pagina_pdf": 16,
+      "pagina_norma": 12,
+      "tipo": "Formulario estructurado; campos y casillas, no tabla de datos",
+      "campos_identificados": [
+        "Código único de ficha",
+        "Fecha de notificación",
+        "I. Datos del establecimiento de salud notificante: nombre del establecimiento; red.",
+        "II. Datos del paciente: apellidos, nombres, número de historia clínica, fecha de nacimiento, tipo de documento de identidad, número de documento, nacionalidad, dirección, distrito, provincia, departamento, edad, sexo, grado de instrucción, seguro de salud, tipo de seguro, etnia-raza.",
+        "III. Etiología de la enfermedad renal crónica.",
+        "IV. Comorbilidades al momento de la captación del caso: comorbilidad 1, 2, 3 y 4.",
+        "V. Modalidad de terapia de reemplazo renal elegida al momento de la notificación: hemodiálisis convencional, hemodiálisis online, diálisis peritoneal ambulatoria, diálisis peritoneal automatizada, manejo conservador.",
+        "VI. Tipo de caso para el sistema de registro: incidente o prevalente.",
+        "VII. Modalidad de terapia de reemplazo renal previa al ingreso al programa de diálisis crónica del caso incidente o caso prevalente: hemodiálisis crónica, diálisis peritoneal crónica ambulatoria, diálisis peritoneal automatizada, trasplante renal, manejo conservador, ninguna modalidad.",
+        "VIII. Perfil serológico para ingreso al programa: resultados de serología Hepatitis C, Hepatitis B, Anti Core (HB), serología VIH, sífilis, anticuerpos Anti-HBs cuantitativo; unidades de referencia indicadas en el formato.",
+        "IX. Datos relacionados con el procedimiento de hemodiálisis crónica: fecha de inicio, establecimiento de salud de primera sesión, tipo de acceso vascular para primera sesión, fecha de colocación, tipo de ingreso a primera sesión (emergencia/electivo); para prevalentes: fecha de ingreso al programa, número de accesos vasculares previos, tipo de acceso actual y fecha.",
+        "X. Datos relacionados con el procedimiento de diálisis peritoneal crónica: colocación de catéter, fecha, tipo de catéter, primera sesión, lugar, modalidad DPC/DPCA/DPA; para prevalentes, fecha de ingreso, tipo de catéter, fecha de colocación.",
+        "XI. Datos relacionados con el procedimiento de elección de la modalidad conservadora: fecha de elección, IPRESS autorizante y motivo.",
+        "XII. Perfil bioquímico al ingreso: urea, creatinina, hemoglobina, hematocrito, proteínas totales, albúmina, fosfatasa alcalina, TGO, TGP, calcio, fósforo, glicemia, ferritina, grupo sanguíneo ABO y Rh; fecha de examen."
+      ]
+    },
+    "anexo_05": {
+      "titulo": "Vigilancia Epidemiológica de la Enfermedad Renal Crónica. Ficha de seguimiento de casos",
+      "pagina_pdf": [
+        17,
+        18
+      ],
+      "pagina_norma": [
+        13,
+        14
+      ],
+      "tipo": "Formulario estructurado con registros mensuales, trimestrales, semestrales y eventos; no tabla de datos",
+      "campos_identificados": [
+        "Código único de ficha; fecha de notificación.",
+        "I. Datos del establecimiento de salud notificante: nombre del establecimiento; red.",
+        "II. Datos del paciente: apellidos, nombres, número de historia clínica, fecha de nacimiento, tipo y número de documento, nacionalidad, dirección, distrito, provincia, departamento, edad, sexo, grado de instrucción, seguro de salud, tipo de seguro, etnia-raza.",
+        "III. Etiología de la enfermedad renal crónica.",
+        "IV. Comorbilidades al momento de la notificación del caso: comorbilidades 1 a 4.",
+        "V. Modalidad de terapia de reemplazo renal del paciente continuador o en seguimiento: hemodiálisis crónica, diálisis peritoneal crónica ambulatoria, diálisis peritoneal automatizada; fecha de admisión en IPRESS y cambios de modalidad con fecha y causa.",
+        "VI. Registro de hospitalizaciones (HDC o DPC): fecha de hospitalización, causa, diagnóstico de egreso/episodio, fecha de egreso y fecha de reintegro al establecimiento.",
+        "VII. Registro del acceso vascular actual en hemodiálisis crónica: tipo de acceso (catéter, catéter temporal, FAV, injerto Goretex), localización, fecha de colocación; registro de pérdida definitiva, causa y nuevo acceso.",
+        "VIII. Modalidad actual de diálisis peritoneal crónica: modalidad y fecha de inicio.",
+        "IX. Tipo de catéter peritoneal actual: recto o curvo y fecha de colocación; registro de cambio de catéter, causa, tipo y fecha.",
+        "X. Peritonitis infecciosa en pacientes en diálisis peritoneal crónica: sí/no, fecha del evento, agente aislado/no aislado y agente.",
+        "XI. Exámenes bioquímicos durante seguimiento: registro mensual (hemoglobina, urea, hematocrito, n.° de eritrocitos, creatinina, calcio, fósforo); registro trimestral (fosfatasa alcalina, proteínas totales, albúmina, TGO, TGP, PTH intacta, hierro sérico, ferritina).",
+        "XII. Vigilancia de infecciones: registro semestral y anual de serología Hepatitis C, Hepatitis B, Anti Core (HB), sífilis, anticuerpos Anti-HBs; registro anual VIH y anticuerpos Anti-HBs para pacientes protegidos, según nota del formato.",
+        "XIII. Adecuación de hemodiálisis durante seguimiento: registro mensual de Kt/V urea, ICP y TRU; registro semestral de FRR.",
+        "XIV. Adecuación de diálisis peritoneal crónica durante seguimiento: registro mensual de Kt/V urea total semanal, ICP y CCr total semanal; registro semestral de FRR y TEP con categorías Alto, Medio alto, Medio bajo, Bajo, No evaluado y fecha.",
+        "XV. Condición final del paciente en seguimiento: fallecimiento (fecha y causa), abandono del programa (fecha), transferencia (fecha y lugar), cambio de modalidad (fecha y causa), nueva modalidad de terapia de reemplazo renal: DPCA, DPA, hemodiálisis crónica, trasplante renal o manejo conservador, con fecha y causa cuando corresponda."
+      ],
+      "nota": "La transcripción de campos procede de la lectura visual del formulario escaneado. Los espacios de llenado, casillas y disposición gráfica se conservan en el PDF fuente; no se reconstruyen como una plantilla editable."
+    },
+    "anexo_06": {
+      "titulo": "Flujo de la información para la Vigilancia de la ERC-t en TDC",
+      "pagina_pdf": 19,
+      "pagina_norma": 15,
+      "tipo": "Diagrama de flujo; no tabla",
+      "actores": [
+        "Establecimiento",
+        "GERESA/DIRESA/DIRIS",
+        "CDC-MINSA"
+      ],
+      "etapas_legibles": [
+        "En el establecimiento, el médico tratante identifica los casos de ERC-t que reciben TDC.",
+        "El caso se registra en el Registro Hospitalario de Diálisis / sistema correspondiente.",
+        "La Oficina de Epidemiología realiza el primer control del caso y analiza la información.",
+        "En el nivel regional se realiza un segundo control de calidad de los datos de la jurisdicción y análisis de la información.",
+        "En CDC-MINSA se realiza un tercer control de calidad de la información y análisis de la información."
+      ],
+      "nota": "Representación textual resumida del diagrama de la página 19 del PDF; las conexiones y retornos se muestran gráficamente en el original."
+    }
+  },
+  "bibliografia": [
+    "Remón-Rodríguez C, Quirós-Ganga P, et al. Resultados del trabajo cooperativo de los registros españoles de diálisis peritoneal: análisis de 12 años de seguimiento. Nefrología. 2014;34(1):18-33.",
+    "Liu FX, Rutherford P, Smoyer-Tomic K, Prichard S, X. Laplante S. A global overview of renal registries: a systematic review. BMC Nephrology. 2015;16:31.",
+    "Loza C, Ramos W, et al. Análisis de la Situación de la Enfermedad Renal crónica en el Perú. Dirección General de Epidemiología-CDC-Minsa. 2015.",
+    "González-Bedat MC, Rosa-Diez G, Ferreiro A. El Registro Latinoamericano de Diálisis y Trasplante Renal: la importancia del desarrollo de los registros nacionales en Latinoamérica. Nefrol Latinoam. 2017;14(1):12-21.",
+    "Li PK-T, Ma TK-W. Global impact of nephropathies. Nephrology. 2017;22(Suppl. 4):9-13.",
+    "Loza C. Editorial: La Enfermedad Renal Crónica en el Perú. Boletín Epidemiológico del Perú. 2018;27-SE 16-2018.",
+    "International Registry in Organ Donation and Transplantation (IRODaT). Diciembre 2017.",
+    "Registro Argentino de Diálisis Crónica 2016. Informe 2017. INCUCAI / Sociedad Argentina de Nefrología.",
+    "United States Renal Data System (USRDS). 2018 USRDS Annual Data Report.",
+    "Registro de Enfermos Renales (GRER), España."
+  ],
+  "reglas_rag": {
+    "documento_base": "Usar esta RM como fuente normativa primaria para la aprobación y publicación de la NTS 209-MINSA/CDC-2023.",
+    "alcance_consulta": [
+      "Vigilancia epidemiológica de ERC terminal en pacientes en terapia de diálisis crónica.",
+      "Identificación, registro, seguimiento y control de calidad de casos incidentes y prevalentes.",
+      "Indicadores de prevalencia, incidencia, abandono, mortalidad y seroconversión.",
+      "Complicaciones de hemodiálisis y diálisis peritoneal.",
+      "Responsabilidades del CDC, autoridades regionales e IPRESS.",
+      "Confidencialidad, anonimización e interoperabilidad de datos.",
+      "Campos de fichas de captación y seguimiento."
+    ],
+    "restricciones": [
+      "No atribuir a la norma criterios clínicos de diagnóstico o tratamiento de ERC que no estén expresamente desarrollados en el documento.",
+      "No inferir valores de corte, metas, periodicidades o fórmulas que no estén escritos en la NTS.",
+      "Distinguir las variables de registro de las recomendaciones terapéuticas.",
+      "Para campos ilegibles de los formularios, consultar la imagen del PDF original; no completar por inferencia.",
+      "La vigencia actual y las modificatorias no se verifican con este PDF aislado."
+    ],
+    "citas_internas": "Citar sección, numeral o anexo y página impresa de la NTS; para la resolución, citar artículo y página PDF."
+  },
+  "control_extraccion": {
+    "metodo": "Lectura visual del PDF escaneado de 19 páginas; se incorporó transcripción estructurada de las tablas de anexos 1-3 y lectura de los campos de los formatos 4-5 y del diagrama 6.",
+    "limitaciones": [
+      "El PDF es un escaneo sin capa de texto fiable.",
+      "Las fichas de los anexos 4 y 5 son formularios gráficos; se indexaron sus campos identificables, no se reprodujo cada casilla ni su geometría.",
+      "El diagrama del Anexo 6 se resumió en etapas legibles; para reconstruir conexiones exactas debe consultarse la imagen original.",
+      "La bibliografía se transcribió de forma resumida; verificar datos bibliográficos en el original si se requiere cita académica exacta."
+    ]
+  }
+}
