@@ -33,7 +33,7 @@ B. Herida de cuero cabelludo sangrante
 C. Hipotensión arterial persistente 
 D. Radiografía de cráneo normal 
  
-4. Varón de 25 años que sufre caída en el corral, dol or intenso y herida en la pierna derecha. Niega alergias a 
+4. Varón de 25 años que sufre caída en el corral, dolor intenso y herida en la pierna derecha. Niega alergias a 
 medicamentos. Al examen: herida con restos de tierra en pierna, donde se exponen músculos y el hueso. ¿Cuál 
 es la indicación correcta? 
 A. Penicilina G sódica 
