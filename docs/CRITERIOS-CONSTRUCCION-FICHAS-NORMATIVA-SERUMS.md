@@ -1,4 +1,4 @@
-# CRITERIOS DE IDENTIFICACIÓN Y CONSTRUCCIÓN DE FICHAS SERUMS
+# CRITERIOS DE IDENTIFICACIÓN Y CONSTRUCCIÓN DE FICHAS NORMATIVA SERUMS
 
 **Archivo de referencia:** `core/sip-data-fichas.js`  
 **Ficha modelo:** `nts-139-historia-clinica`  
