@@ -14,7 +14,7 @@
 
 <!-- PÁGINA 1 -->
 
-NORMA TÉCNICA DE SALUD N* 174 -MINSA/2021/DGAIN
+NORMA TÉCNICA DE SALUD N* 171 -MINSA/2021/DGAIN
 
 NORMA TÉCNICA DE SALUD PARA LA ADECUACIÓN DE LOS SERVICIOS
 
@@ -216,7 +216,7 @@ idem.
 
 <!-- PÁGINA 4 -->
 
-NORMA TÉCNICA DE SALUD N* 1$ 1- MINSA/2021/DGAIN
+NORMA TÉCNICA DE SALUD N* 171- MINSA/2021/DGAIN
 NORMA TÉCNICA DE SALUD PARA LA ADECUACIÓN DE LOS SERVICIOS DE SALUD DEL PRIMER NIVEL DE ATENCION
 DE SALUD FRENTE A LA PANDEMIA POR COVID-19 EN EL PERÚ
 
@@ -362,7 +362,7 @@ compensaciones y entregas económicas del personal de la salud al servicio del E
 
 <!-- PÁGINA 6 -->
 
-NORMA TÉCNICA DE SALUD N* 4 3 1- MINSA/2021/DGAIN .
+NORMA TÉCNICA DE SALUD N* 171- MINSA/2021/DGAIN .
 NORMA TÉCNICA DE SALUD PARA LA ADECUACIÓN DE LOS SERVICIOS DE SALUD DEL PRIMER NIVEL DE ATENCIÓN
 DE SALUD FRENTE A LA PANDEMIA POR COVID-19 EN EL PERÚ
 
@@ -426,7 +426,7 @@ Sanitaria para el seguimiento clínico de personas afectadas por COVID-19 en el 
 
 <!-- PÁGINA 7 -->
 
-NORMA TÉCNICA DE SALUD N* 4 % | ~ MINSA/2021/DGAIN
+NORMA TÉCNICA DE SALUD N* 171 ~ MINSA/2021/DGAIN
 
 NORMA TÉCNICA DE SALUD PARA LA ADECUACIÓN DE LOS SERVICIOS DE SALUD DEL PRIMER NIVEL DE ATENCION
 
@@ -497,7 +497,7 @@ Reglamento de la Ley N* 29414, Ley que establece los Derechos de las Personas Us
 
 <!-- PÁGINA 8 -->
 
-NORMA TECNICA DE SALUD N* 13 1- MINSA/2021/DGAIN
+NORMA TECNICA DE SALUD N* 171- MINSA/2021/DGAIN
 NORMA TÉCNICA DE SALUD PARA LA ADECUACIÓN DE LOS SERVICIOS DE SALUD DEL PRIMER NIVEL DE ATENCIÓN
 DE SALUD FRENTE A LA PANDEMIA POR COVID-19 EN EL PERÚ
 
@@ -557,7 +557,7 @@ siguientes estrategias:
 
 <!-- PÁGINA 9 -->
 
-NORMA TÉCNICA DE SALUD N* 1 1- MINSA/2021/DGAIN
+NORMA TÉCNICA DE SALUD N* 171- MINSA/2021/DGAIN
 NORMA TECNICA DE SALUD PARA LA ADECUACIÓN DE LOS SERVICIOS DE SALUD DEL PRIMER NIVEL DE ATENCION
 DE SALUD FRENTE A LA PANDEMIA POR COVID-19 EN EL PERÚ
 
@@ -620,7 +620,7 @@ epidemiológica vigente.
 
 <!-- PÁGINA 10 -->
 
-. NORMA TÉCNICA DE SALUD N* 1 + 1- MINSA/2021/IDGAIN
+. NORMA TÉCNICA DE SALUD N* 171- MINSA/2021/IDGAIN
 NORMA TECNICA DE SALUD PARA LA ADECUACIÓN DE LOS SERVICIOS DE SALUD DEL PRIMER NIVEL DE ATENCION
 DE SALUD FRENTE A LA PANDEMIA POR COVID-19 EN EL PERU
 
@@ -692,7 +692,7 @@ salud a través de telesalud o atenciones presenciales con citas
 
 <!-- PÁGINA 11 -->
 
-) NORMA TECNICA DE SALUD N* £ 4 - MINSA/2021/0GAIN
+) NORMA TECNICA DE SALUD N* 171 - MINSA/2021/0GAIN
 NORMA TÉCNICA DE SALUD PARA LA ADECUACIÓN DE LOS SERVICIOS DE SALUD DEL PRIMER NIVEL DE ATENCIÓN
 DE SALUD FRENTE A LA PANDEMIA POR COVID-19 EN EL PERÚ
 
@@ -751,7 +751,7 @@ Salud.
 
 <!-- PÁGINA 12 -->
 
-NORMA TÉCNICA DE SALUD N* 13 1- MINSA/2021/DGAIN
+NORMA TÉCNICA DE SALUD N* 171- MINSA/2021/DGAIN
 
 NORMA TECNICA DE SALUD PARA LA ADECUACION DE LOS SERVICIOS DE SALUD DEL PRIMER NIVEL DE ATENCIÓN
 
@@ -830,7 +830,7 @@ aislamiento domiciliario, vigilancia de población en riesgo,
 
 <!-- PÁGINA 13 -->
 
-NORMA TÉCNICA DE SALUD N* 4 %+ 4~ MINSA/2021/DGAIN
+NORMA TÉCNICA DE SALUD N* 171~ MINSA/2021/DGAIN
 NORMA TÉCNICA DE SALUD PARA LA ADECUACION DE LOS SERVICIOS DE SALUD DEL PRIMER NIVEL DE ATENCIÓN
 DE SALUD FRENTE A LA PANDEMIA POR COVID-19 EN EL PERÚ
 
@@ -887,7 +887,7 @@ acuerdo a la necesidad de la demanda, en tanto se mantenga el riesgo
 
 <!-- PÁGINA 14 -->
 
-NORMA TÉCNICA DE SALUD N* 1 3 1- MINSA/2021/DGAIN
+NORMA TÉCNICA DE SALUD N* 171- MINSA/2021/DGAIN
 
 NORMA TÉCNICA DE SALUD PARA LA ADECUACIÓN DE LOS SERVICIOS DE SALUD DEL PRIMER NIVEL DE ATENCIÓN
 
@@ -949,7 +949,7 @@ en la IPRESS del Primer Nivel de Atención de Salud, se procede
 
 <!-- PÁGINA 15 -->
 
-NORMA TÉCNICA DE SALUD N* $ % 4~ MINSA/2021/DGAIN
+NORMA TÉCNICA DE SALUD N* 171 MINSA/2021/DGAIN
 
 NORMA TÉCNICA DE SALUD PARA LA ADECUACIÓN DE LOS SERVICIOS DE SALUD DEL PRIMER NIVEL DE ATENCION
 
@@ -1009,7 +1009,7 @@ IAFAS que corresponda.
 
 <!-- PÁGINA 16 -->
 
-NORMA TÉCNICA DE SALUD N* § ? 1- MINSA/2021/DGAIN
+NORMA TÉCNICA DE SALUD N* 171- MINSA/2021/DGAIN
 
 NORMA TÉCNICA DE SALUD PARA LA ADECUACIÓN DE LOS SERVICIOS DE SALUD DEL PRIMER NIVEL DE ATENCION
 
@@ -1073,7 +1073,7 @@ conformación de los Ell en las IPRESS del Primer Nivel de
 
 <!-- PÁGINA 17 -->
 
-. NORMA TÉCNICA DE SALUD N* 4$ 4 — MINSA/2021/DGAIN
+. NORMA TÉCNICA DE SALUD N* 171 — MINSA/2021/DGAIN
 NORMA TÉCNICA DE SALUD PARA LA ADECUACIÓN DE LOS SERVICIOS DE SALUD DEL PRIMER NIVEL DE ATENCIÓN
 DE SALUD FRENTE A LA PANDEMIA POR COVID-19 EN EL PERU
 
@@ -1139,7 +1139,7 @@ salud individual y salud pública.
 
 <!-- PÁGINA 18 -->
 
-, NORMA TECNICA DE SALUD N* 1 F 4= MINSA/2021/0GAIN
+, NORMA TECNICA DE SALUD N* 171 MINSA/2021/0GAIN
 NORMA TECNICA DE SALUD PARA LA ADECUACIÓN DE LOS SERVICIOS DE SALUD DEL PRIMER NIVEL DE ATENCIÓN
 DE SALUD FRENTE A LA PANDEMIA POR COVID-19 EN EL PERÚ
 
@@ -1193,7 +1193,7 @@ supervisión del cumplimiento de la presente Norma Técnica de Salud.
 
 <!-- PÁGINA 19 -->
 
-NORMA TÉCNICA DE SALUD N* | F 1 - MINSA/2021/DGAIN
+NORMA TÉCNICA DE SALUD N* 171- MINSA/2021/DGAIN
 
 NORMA TÉCNICA DE SALUD PARA LA ADECUACIÓN DE LOS SERVICIOS DE SALUD DEL PRIMER NIVEL DE ATENCIÓN
 
@@ -1254,7 +1254,7 @@ Procesos del Circuito de Atención NO COVID-19.
 
 <!-- PÁGINA 20 -->
 
-NORMA TECNICA DE SALUD N* 14 i’ MINSA/2021/DGAIN .
+NORMA TECNICA DE SALUD N* 171 MINSA/2021/DGAIN .
 NORMA TÉCNICA DE SALUD PARA LA ADECUACIÓN DE LOS SERVICIOS DE SALUD DEL PRIMER NIVEL DE ATENCIÓN
 DE SALUD FRENTE A LA PANDEMIA POR COVID-19 EN EL PERÚ
 
@@ -1277,7 +1277,7 @@ riesgo.
 
 <!-- PÁGINA 21 -->
 
-. NORMA TÉCNICA DE SALUD N* $ F 1- MINSA/2021/DGAIN
+. NORMA TÉCNICA DE SALUD N* 171 - MINSA/2021/DGAIN
 NORMA TÉCNICA DE SALUD PARA LA ADECUACIÓN DE LOS SERVICIOS DE SALUD DEL PRIMER NIVEL DE ATENCIÓN
 DE SALUD FRENTE A LA PANDEMIA POR COVID-19 EN EL PERÚ
 
@@ -1340,7 +1340,7 @@ Si presento alguna de las siguientes molestias:
 
 <!-- PÁGINA 22 -->
 
-. NORMA TÉCNICA DE SALUD N* %1 1- MINSA/2021/DGAIN )
+. NORMA TÉCNICA DE SALUD N* 171- MINSA/2021/DGAIN )
 NORMA TÉCNICA DE SALUD PARA LA ADECUACION DE LOS SERVICIOS DE SALUD DEL PRIMER NIVEL DE ATENCIÓN
 DE SALUD FRENTE A LA PANDEMIA POR COVID-19 EN EL PERÚ
 
@@ -1451,74 +1451,9 @@ alcohol.
 
 <!-- PÁGINA 24 -->
 
-V3yIO9'rA
 
-+,pnies ep |euosiad 10d eoibojowapido elouejbiA
 
-eolgnd PNIES Sp PEPINIOY | 6 ]
-
-. “pnies ap [euos.ad Jod sejeuoloeoIUNWOS Á SEAIBONPS SOLOIOLSAJSJUI K seqiwe pnieg mem_hﬁ_«ww - i
-+ 'pnjes ap [euosiad Jod uoloejualoaja | K senwe pies wmwwm“‘_v_.”“ww ñ
-enejunuo
-+ '(Jeooedse) pnjes el ap ¡BuoIsajo1d o.jo Jod ei K selwe pnies mv u………us_…uw 9 |
-‘BLIBJIUNWOD Á Jel|iwey BUDIPSW US e)siferdoadss (e)ooIpatw Jod el Eueyunuo9 S
-— _ — — — - Á Jemwed pnjes ep pepianoy
-Jesausb (e)ooIpaw Jod eel eveNunos v
-
-Á Jeue- pnies ep pepianoy
-
-solejues sojnpo.d Á sooipau soniSodsip 'soonngoeuwej sojnpo1d ap opuedx3
-
-sojueueo|pau uoo UQIUBYY | € |
-
-"6L-GIAO9 eled eonsoubelp eqanid op eijseniu ap ewo|
-
-,ensenwu
-ep ewo} Á eonsouBerp eganig
-
-ugIPezINAajS Á LONDajUISap “ezaIdur]
-
-SOI2IAISS 3P esaueg E| 3P LOINESAId
-
-pnjes ap ¡euos.ad Jod osJo)uowWeja |
-
-UgI0ezI|AjS |
-Á ug1998juisap *ezaldur {
-
-PEPIANOY
-
-eusejxe ejnsuo9 SSdN
-
-ouefn.Io (e)ooIpaw sod ugIejuellosja|
-
-ouefnio (e)ooIpaw Jod exnsuovaje |
-
-eueyxs ejnsuo9 SSdN
-
--GIAO9 opetous.eja |eNBIP sfen| :pnjes el ep ¡euoIsajoJd Jod eperuaJayp enojenquie uoIOUS)y
-
-euseyxe ejnsuo9 SSdN | Y
-€
-
-euejxe BjNsuo) ssdn
-
-61-GINO9
-opelusieyq [elouasald efe| :pnjes el ap eLo1sej01d Jod eperouaJayIp enojejnque ugIDUaNy
-
-pnjes ep so19m1as ap esauej ej ap U
-
-pnies ap ugruayy
-
-euaxse ejnsuo9 SSdN L
-pnjes
-
-ap SOIDIAISS ep e1oj9npos1g pepiun
-
-ap ¡SAIN 10ull1d p SSHUdi el US 6L-GIAO9 Vl LoIUejy ep orinau1o ¡ep pnjes ep soroines ap BISHED €0 ,N OXUY
-
-N¥3d 73 N3 61-0IAOD ¥Od VINIANVd Y1 Y 31N344 QNTVS 30 NOI9NILY 30 T3AIN YNIAd 130 ANTVS 30 SOIJIAYIS SOT 30 NOI9YN930V Y1 ValVd ANTVS 30 VIIN93L YIWHON
-
-NIVOQ/LZ02ZIYSNIW - Y + T -N ANTVS 30 VIINIIL VWNON
+-GIAO9 opetous.eja |eNBIP sfen| :pnjes el e
 
 
 <!-- PÁGINA 25 -->
@@ -1629,61 +1564,17 @@ enterio de
 Paciente sospechoso o
 confirmado en situacion de
 Tiaje emergencia/urgencia? Despacho Coordina y
-e — / *—J de detenming E-S
-g pc N s ambulancia destino
-M | )
-E N
-[ Cocrdina
-LERR /ESP |
-Evaluación
-8 | Médica en
-g FO(O
-E —
-Ea [ Se brinda | — Coordina Transporte |
-í | Atención r— »——bi referenca Asistdo de |
-E _ enfoco - _on CRUE | Paciente J
-Es b e
-trasiado?
-$ ,
-- Recibe
-% ‘ | paciente
+e 
 __l, —]s: —Ú] - |
 
 
 <!-- PÁGINA 28 -->
 
-8T V3UNOO CA
-
-ST-IN02 fo 31033 SYNd |3P
-— — 53 3 10:62)u7 ugpuanail ap odmb3 13
-1 BO
-1 “ | 10d senmuadrawa |
-epeueyuopuay | -| ! — — Asepusin —|
-. e … _ll_ …_“_..………H__ —
-Jod saquaped S_u……&….n uE | | .
-E a…u:o.._…_…umw 1 E4SIA © exnsuos
-- I_º_ ap ugewesdold
-113 —
-sojuawesipaw — — —
-ap edanuz ! ! —
-? “ e —º =m TIIIIIII uoNejuaLcaja.
-c ! H 113 JOd ¡epuasasd
-—— —| apopnsse ! pnjes A |enpiaipu| i o epuejsip e afeu
-oquapuensaju| | 2MOdsuel | - - í “ ¡ Wdu_loal — oBJoyuoWAjeL
-opaIog 1 u— G eied
-« “ v: _ NW wv … C tton UojoewWeIdog
-u_ … …ocº…u:oi&c_ | - e
-1 — E Í 10d B_..Eooo_:. ‘l uvu..._o_uaEEuo._ a
-
-E6L-GIAO9 ON UOI9USI Y IP 0319419 [IP SOSIV04d :90 ,N OXSUY
-
-N¥3d 73 N3 64-QIA0D ¥Od VINIANYd Y1 Y 31N344 ANTVS 30 NOIONILY 30 TIAIN ¥IWId 130 ANTVS 30 SOIDIAYIS SOT 30 NOIIVNIIAY Y1 VVd ANTVS 30 VOINO31 VINHON
-NIVOQ/IZ0ZIVSNIN~ | £ | N OMIVS 30 VOINDIL YWHON
-
+8T 
 
 <!-- PÁGINA 29 -->
 
-. NORMA TÉCNICA DE SALUD N* 1 71 — MINSA/2021/DGAIN
+. NORMA TÉCNICA DE SALUD N* 171 — MINSA/2021/DGAIN
 NORMA TÉCNICA DE SALUD PARA LA ADECUACIÓN DE LOS SERVICIOS DE SALUD DEL PRIMER NIVEL DE AT ENCIÓN
 DE SALUD FRENTE A LA PANDEMIA POR COVID-19 EN EL PERÚ
 
