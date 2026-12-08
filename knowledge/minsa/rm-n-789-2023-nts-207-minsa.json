@@ -1,0 +1,126 @@
+{
+  "identificador_archivo": "rm-n-789-2023-nts-207-minsa",
+  "archivo_fuente": "rm-n-789-2023-nts-207-minsa.pdf",
+  "archivo_markdown": "rm-n-789-2023-nts-207-minsa.md",
+  "archivo_metadatos": "rm-n-789-2023-nts-207-minsa.json",
+  "tipo_documento": "Resolución Ministerial y Norma Técnica de Salud anexa",
+  "institucion_emisora": "Ministerio de Salud del Perú (MINSA)",
+  "pais": "Perú",
+  "numero_resolucion": "Resolución Ministerial N.° 789-2023-MINSA",
+  "fecha_resolucion": "2023-08-18",
+  "numero_norma_tecnica": "NTS N.° 207-MINSA/DGIESP-2023",
+  "titulo_norma": "Norma Técnica de Salud para el Cuidado Integral de Salud de las Personas Adultas Mayores",
+  "materia": [
+    "cuidado integral de salud",
+    "personas adultas mayores",
+    "atención sanitaria",
+    "envejecimiento saludable"
+  ],
+  "idioma": "es",
+  "formato_fuente": "application/pdf",
+  "paginas_pdf": 78,
+  "paginas_con_texto_extraido": 78,
+  "tamano_fuente_bytes": 17308897,
+  "sha256_fuente": "87438a8fe2a50bbfd186dab178b27aad48adf62988c8bbbd0df23118a6fd7aaf",
+  "anexos_identificados": [
+    {
+      "numero": 1,
+      "titulo": "Flujograma de cuidado de salud"
+    },
+    {
+      "numero": 2,
+      "titulo": "Formato de la historia clínica para el cuidado integral de salud"
+    },
+    {
+      "numero": 3,
+      "titulo": "Escalas de valoración geriátrica según categoría del establecimiento de salud"
+    },
+    {
+      "numero": "4A",
+      "titulo": "VACAM breve"
+    },
+    {
+      "numero": "4B",
+      "titulo": "Instrumentos de valoración"
+    },
+    {
+      "numero": "4C",
+      "titulo": "Instrumentos de valoración"
+    },
+    {
+      "numero": "4D",
+      "titulo": "Instrumentos de valoración"
+    },
+    {
+      "numero": 5,
+      "titulo": "Procedimientos de laboratorio complementario"
+    },
+    {
+      "numero": "6A",
+      "titulo": "Procedimientos médicos de apoyo al diagnóstico"
+    },
+    {
+      "numero": "6B",
+      "titulo": "Procedimientos médicos de apoyo al diagnóstico"
+    },
+    {
+      "numero": 7,
+      "titulo": "Estándares de calidad en Geriatría"
+    },
+    {
+      "numero": 8,
+      "titulo": "Prestaciones de salud en el establecimiento de salud"
+    },
+    {
+      "numero": 9,
+      "titulo": "Prestaciones de salud en el establecimiento de salud"
+    },
+    {
+      "numero": 10,
+      "titulo": "Plan de cuidado de salud"
+    },
+    {
+      "numero": 11,
+      "titulo": "Paquete de cuidado integral"
+    },
+    {
+      "numero": 12,
+      "titulo": "Ambientes prestacionales para el cuidado de salud"
+    },
+    {
+      "numero": 13,
+      "titulo": "Ambientes complementarios para el cuidado de salud"
+    },
+    {
+      "numero": 14,
+      "titulo": "Materiales, equipos e instrumentos médicos para el cuidado"
+    },
+    {
+      "numero": 15,
+      "titulo": "Criterios"
+    },
+    {
+      "numero": 16,
+      "titulo": "Indicadores"
+    }
+  ],
+  "extraccion": {
+    "metodo": "Extracción de la capa de texto OCR existente en el PDF con pdftotext -layout",
+    "paginas_segmentadas": 78,
+    "conservacion_disposicion": "Cada página se encapsuló como texto preformateado en Markdown para preservar alineación, columnas y tablas de texto",
+    "ocr_secundario_completo": false,
+    "revision_humana_integral": false,
+    "verificacion_visual_integral_de_tablas": false,
+    "limitaciones": [
+      "El reconocimiento óptico preexistente contiene errores de lectura en algunas palabras, números y caracteres.",
+      "La extracción de texto no garantiza reproducir celdas combinadas, líneas, sellos, firmas, diagramas ni contenido exclusivamente gráfico.",
+      "No se afirma que todas las tablas hayan sido reconstruidas semánticamente; se conserva la disposición textual disponible por página."
+    ]
+  },
+  "integridad": {
+    "pdf_original_modificado": false,
+    "nombre_base_conservado": true,
+    "contenido_textual_paginas": 621073,
+    "archivo_markdown_bytes": 625333
+  }
+}
