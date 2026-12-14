@@ -972,7 +972,7 @@ Fecha: ____________
 1. Manejo en emergencia.
 2. Atención inmediata: Supervisión continua, restricción de medios letales, contención e intervención en crisis y otras según corresponda.
 3. ¿Requiere hospitalización?
-   - **NO** → Alta con contrarreferencia, contacto ≤ 48 h y cita presencial ≤ 7 días, brinda indicaciones. [En el gráfico, desde este recuadro sale una línea de retorno hacia la parte superior del flujograma; su destino exacto no es legible con certeza.]
+   - **NO** → Alta con contrarreferencia, contacto ≤ 48 h y cita presencial ≤ 7 días, brinda indicaciones. [En el gráfico, desde este recuadro sale una línea de retorno hacia la parte superior del flujograma; su destino exacto se visualiza la flecha hacia *C: Manejo riesgo suicida moderado** ]
    - **SÍ** → Coordina hospitalización (general o UHSMA) → Manejo en hospitalización → Medidas de seguridad, observación continua, psicofármacos, intervenciones psicoterapéuticas → PTI. Plan de seguridad.
 4. ¿Estable clínicamente?
    - **NO** → Continúa con hospitalización y el manejo intensivo (→ Manejo en hospitalización).
