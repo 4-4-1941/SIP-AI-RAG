@@ -1366,7 +1366,7 @@ Explorar directamente:
 - **Contención física:** Debe considerarse únicamente como última alternativa y priorizando siempre estrategias de comunicación y desescalamiento.
 - **Seguimiento y continuidad de cuidados:** Garantizar referencia, seguimiento y acceso oportuno a servicios de salud mental.
 
-**RECOMENDACIONES [ILEGIBLE]**
+**RECOMENDACIONES GENERALES**
 
 - Escuchar más de lo que se habla.
 - No apresurar la resolución de la crisis.
